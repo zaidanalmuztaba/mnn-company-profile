@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Company Profile · PT Matur Nuwun Nusantara</title>
-<meta name="description" content="Profil digital PT Matur Nuwun Nusantara: precision cooling, chiller, proteksi kebakaran, UPS, proteksi petir, dan monitoring untuk pusat data dan fasilitas kritis. Sejak 1987.">
-<meta name="theme-color" content="#102A43">
+<meta name="description" content="Company Profile digital interaktif PT Matur Nuwun Nusantara: precision cooling, chiller, proteksi kebakaran, UPS, proteksi petir, dan monitoring DCIM untuk pusat data & fasilitas kritis sejak 1987.">
+<meta name="theme-color" content="#0D2236">
 <link rel="canonical" href="https://zaidanalmuztaba.github.io/mnn-company-profile/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zaidanalmuztaba.github.io/mnn-company-profile/">
 <meta property="og:site_name" content="PT Matur Nuwun Nusantara">
 <meta property="og:title" content="Company Profile · PT Matur Nuwun Nusantara">
-<meta property="og:description" content="Solusi infrastruktur pusat data dan fasilitas kritis sejak 1987: precision cooling, daya cadangan, dan proteksi kebakaran.">
+<meta property="og:description" content="Profil Perusahaan PT Matur Nuwun Nusantara sejak 1987 — solusi infrastruktur pusat data dan fasilitas kritis.">
 <meta property="og:image" content="https://zaidanalmuztaba.github.io/mnn-company-profile/img/share.jpg">
 <meta property="og:image:secure_url" content="https://zaidanalmuztaba.github.io/mnn-company-profile/img/share.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -21,742 +21,1069 @@
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Company Profile · PT Matur Nuwun Nusantara">
-<meta name="twitter:description" content="Solusi infrastruktur pusat data dan fasilitas kritis sejak 1987: precision cooling, daya cadangan, dan proteksi kebakaran.">
+<meta name="twitter:description" content="Profil Perusahaan PT Matur Nuwun Nusantara sejak 1987 — solusi infrastruktur pusat data dan fasilitas kritis.">
 <meta name="twitter:image" content="https://zaidanalmuztaba.github.io/mnn-company-profile/img/share.jpg">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@80..115,500..900&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/cover.webp">
 <style>
 :root{
-  --navy:#102A43; --navy-2:#16395A; --navy-3:#1E4A72; --ink:#0D2135;
-  --cream:#F6F3EC; --paper:#FFFFFF; --tile:#EEF1F4;
-  --gold:#F2B347; --gold-ink:#9A6410;
-  --muted:#4F6072; --muted-d:#A9B8C7;
-  --line:rgba(16,42,67,.13); --line-d:rgba(255,255,255,.14);
-  --wa:#25D366; --wa-ink:#04331A;
-  --bar:58px; --ctl:64px;
+  --desk:#081726;
+  --navy:#102A43; --navy-2:#163858; --ink:#0D2236;
+  --cream:#F6F3EC; --paper:#FFFFFF; --tile:#EEF1F5;
+  --gold:#F2B347; --gold-ink:#96600B;
+  --muted:#4F6072; --muted-d:#A8B9C9;
+  --line:rgba(16,42,67,.12); --line-d:rgba(255,255,255,.13);
+  --wa:#25D366; --wa-ink:#033018;
+  --hud:56px;
   --r:18px; --r-sm:12px;
-  --ease:cubic-bezier(.2,.7,.2,1);
-  --f:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.2,.75,.2,1);
+  --f-disp:"Archivo",system-ui,-apple-system,sans-serif;
+  --f-body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-serif:"Instrument Serif",Georgia,serif;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;background:var(--navy);color:var(--ink);font-family:var(--f);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
-body{overflow:hidden;overscroll-behavior:none}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hud) + 18px);background:var(--desk);color:var(--ink);font-family:var(--f-body);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body{overflow-x:clip;min-height:100%;background:radial-gradient(1100px 600px at 50% 0%, #133250 0%, var(--desk) 62%)}
 img{display:block;max-width:100%;height:auto}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-/* ---------- top bar ---------- */
-.bar{position:fixed;inset:0 0 auto;height:calc(var(--bar) + env(safe-area-inset-top));padding:env(safe-area-inset-top) max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left));display:flex;align-items:center;justify-content:space-between;z-index:30;color:#fff;background:var(--navy)}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
-.brand img{width:34px;height:auto}
-.brand span{font-weight:700;font-size:13px;line-height:1.15;letter-spacing:.01em;font-stretch:105%}
-.bar-r{display:flex;align-items:center;gap:4px}
-.count{font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted-d);margin-right:6px;letter-spacing:.04em}
-.count b{color:#fff;font-weight:700}
-.ibtn{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;transition:background .2s,transform .15s}
-.ibtn:hover{background:rgba(255,255,255,.1)}
-.ibtn:active{transform:scale(.94)}
-.ibtn svg{width:22px;height:22px}
+/* ---------- Minimal Document HUD (Not a website navbar) ---------- */
+.hud{position:fixed;inset:0 0 auto;z-index:40;height:calc(var(--hud) + env(safe-area-inset-top));padding:env(safe-area-inset-top) max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(8,23,38,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
+.hud-l{display:flex;align-items:center;gap:10px;min-width:0}
+.hud-logo{display:flex;align-items:center;gap:8px;text-decoration:none;flex:none;min-height:42px}
+.hud-logo img{width:30px;height:auto}
+.hud-pos{display:flex;align-items:center;gap:8px;min-width:0;padding-left:10px;border-left:1px solid rgba(255,255,255,.15)}
+.hud-num{font-family:var(--f-disp);font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--muted-d);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hud-num b{color:var(--gold)}
+.hud-ttl{font-size:13px;font-weight:600;color:#E3ECF4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hud-r{display:flex;align-items:center;gap:6px;flex:none}
+.hbtn{height:38px;padding:0 12px;border-radius:999px;display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:650;color:#E6EEF5;background:rgba(255,255,255,.08);text-decoration:none;transition:background .2s,transform .15s}
+.hbtn:hover{background:rgba(255,255,255,.16)}
+.hbtn:active{transform:scale(.95)}
+.hbtn svg{width:17px;height:17px;flex:none}
+.hbtn.ic-only{width:38px;padding:0;justify-content:center}
+.hbtn.wa{background:var(--wa);color:var(--wa-ink);font-weight:750}
+.hbtn.wa:hover{background:#2ae06e}
+@media (max-width:480px){.hbtn .lbl{display:none}.hbtn{width:38px;padding:0;justify-content:center}}
+.prog{position:absolute;left:0;right:0;bottom:-1px;height:2.5px;background:rgba(255,255,255,.06)}
+.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .1s linear}
 
-/* ---------- deck ---------- */
-.deck{position:fixed;left:0;right:0;top:calc(var(--bar) + env(safe-area-inset-top));bottom:calc(var(--ctl) + env(safe-area-inset-bottom));display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.deck::-webkit-scrollbar{display:none}
-.page{position:relative;flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;overflow-y:auto;overflow-x:hidden;container-type:inline-size;background:var(--cream);scrollbar-width:none}
-.page::-webkit-scrollbar{display:none}
-.page.dark{background:var(--navy);color:#fff}
-.in{min-height:100%;display:flex;flex-direction:column;padding:clamp(20px,6cqi,40px) clamp(20px,6cqi,40px) clamp(14px,4cqi,26px)}
-.folio{margin-top:auto;padding-top:18px;display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.dark .folio{color:var(--muted-d)}
-.folio b{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+/* ---------- Right Vertical Chapter Rail (Desktop) ---------- */
+.rail{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:35;display:none;flex-direction:column;gap:7px;padding:10px 7px;border-radius:999px;background:rgba(8,23,38,.72);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.1)}
+@media (min-width:1080px){.rail{display:flex}}
+.rail a{position:relative;width:10px;height:10px;border-radius:999px;background:rgba(255,255,255,.24);transition:all .25s var(--ease);display:block}
+.rail a:hover{background:rgba(255,255,255,.7);transform:scale(1.25)}
+.rail a.active{height:24px;background:var(--gold)}
+.rail a::before{content:attr(data-tip);position:absolute;right:22px;top:50%;transform:translateY(-50%) translateX(6px);background:var(--navy);color:#fff;font-size:12px;font-weight:600;padding:5px 11px;border-radius:8px;white-space:nowrap;border:1px solid rgba(255,255,255,.14);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.rail a:hover::before{opacity:1;transform:translateY(-50%) translateX(0)}
+
+/* ---------- Vertical Document Stack (Sheets) ---------- */
+.doc{width:min(820px,100%);margin:0 auto;padding:calc(var(--hud) + env(safe-area-inset-top) + 14px) 12px calc(36px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:18px}
+@media (min-width:760px){.doc{padding:calc(var(--hud) + 28px) 24px 56px;gap:28px}}
+
+.sheet{position:relative;background:var(--cream);color:var(--ink);border-radius:20px;overflow:hidden;box-shadow:0 28px 60px -24px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);container-type:inline-size}
+.sheet.dark{background:var(--navy);color:#fff}
+.sheet-in{padding:clamp(22px,5.2cqi,48px) clamp(20px,5.5cqi,52px) clamp(18px,4cqi,32px);display:flex;flex-direction:column}
+
+/* Sheet Running Header & Folio Footer */
+.sh-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:clamp(14px,3cqi,22px);margin-bottom:clamp(16px,3.2cqi,26px);border-bottom:1px solid var(--line)}
+.dark .sh-top{border-color:var(--line-d)}
+.sh-brand{display:flex;align-items:center;gap:9px;font-family:var(--f-disp);font-weight:800;font-size:12.5px;letter-spacing:.01em;color:var(--ink)}
+.dark .sh-brand{color:#E4EDF5}
+.sh-brand img{width:26px;height:auto}
+.sh-chap{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+.dark .sh-chap{color:var(--gold)}
+
+.folio{margin-top:clamp(22px,4cqi,36px);padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.dark .folio{border-color:var(--line-d);color:var(--muted-d)}
+.folio b{font-family:var(--f-disp);font-weight:800;font-size:12.5px;color:var(--ink);font-variant-numeric:tabular-nums}
 .dark .folio b{color:var(--gold)}
 
-/* desktop: pages become sheets */
-@media (min-width:860px) and (min-aspect-ratio:1/1){
-  :root{--pw:min(540px,calc((100dvh - var(--bar) - var(--ctl) - 36px) * .65))}
-  .deck{padding:18px calc((100vw - var(--pw)) / 2);gap:36px;scroll-padding-inline:calc((100vw - var(--pw)) / 2)}
-  .page{flex-basis:var(--pw);border-radius:22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06);transition:transform .6s var(--ease),opacity .6s var(--ease)}
-  .page:not(.is-active){transform:scale(.92);opacity:.42;cursor:pointer}
-  .page:not(.is-active):hover{opacity:.6}
-  .js .page:not(.is-active) .rv{opacity:1;transform:none}
-  .page.dark{background:var(--navy-2)}
-  body{background:radial-gradient(120% 80% at 50% 0%,#18405F 0%,var(--navy) 60%)}
-  .deck{background:transparent}
-  .bar{background:transparent}
-}
-
-/* ---------- type ---------- */
-.eyebrow{font-family:var(--f-serif);font-style:italic;font-size:clamp(17px,4.6cqi,24px);color:var(--gold-ink);line-height:1.1}
+/* ---------- Typography ---------- */
+.eyebrow{font-family:var(--f-serif);font-style:italic;font-size:clamp(18px,3.4cqi,24px);color:var(--gold-ink);line-height:1.15}
 .dark .eyebrow{color:var(--gold)}
-.h1{font-weight:900;font-stretch:110%;font-size:clamp(42px,14.5cqi,96px);line-height:.92;letter-spacing:-.025em}
-.h2{font-weight:850;font-stretch:108%;font-size:clamp(30px,9.4cqi,56px);line-height:.98;letter-spacing:-.02em;margin-top:6px;text-wrap:balance}
-.h3{font-weight:800;font-size:clamp(16px,4.4cqi,21px);line-height:1.15;letter-spacing:-.005em}
-.lead{font-size:clamp(15px,4.1cqi,18px);line-height:1.5;color:var(--muted);margin-top:14px;text-wrap:pretty}
-.dark .lead{color:#C9D5E1}
-.p{font-size:clamp(14px,3.75cqi,16px);line-height:1.5;color:var(--muted);text-wrap:pretty}
-.dark .p{color:#C2CFDC}
-.model{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:4px}
+.h1{font-family:var(--f-disp);font-weight:900;font-stretch:108%;font-size:clamp(42px,11.5cqi,86px);line-height:.94;letter-spacing:-.025em}
+.h2{font-family:var(--f-disp);font-weight:850;font-stretch:106%;font-size:clamp(28px,6.2cqi,46px);line-height:1.02;letter-spacing:-.02em;margin-top:6px;text-wrap:balance}
+.h3{font-family:var(--f-disp);font-weight:800;font-size:clamp(16px,2.8cqi,20px);line-height:1.2}
+.lead{font-size:clamp(15px,2.5cqi,17.5px);line-height:1.6;color:var(--muted);margin-top:12px;text-wrap:pretty}
+.dark .lead{color:#C8D6E3}
+.p{font-size:clamp(13.8px,2.2cqi,15.5px);line-height:1.58;color:var(--muted);text-wrap:pretty}
+.dark .p{color:#BFCEDB}
+.model{font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-ink)}
 .dark .model{color:var(--gold)}
-.rule{height:2px;background:var(--gold);width:100%;border:0}
 
-/* ---------- reveal on page enter ---------- */
-.js .page .rv{opacity:0;transform:translateY(16px)}
-.js .page.seen .rv{opacity:1;transform:none;transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:calc(var(--i,0) * 60ms + 40ms)}
-.js #cover.seen .rv{transition-duration:.45s;transition-delay:calc(var(--i,0) * 45ms)}
-@media (prefers-reduced-motion:reduce){.js .page .rv{opacity:1!important;transform:none!important;transition:none!important}*{scroll-behavior:auto!important}}
+/* Scroll Reveal inside sheets */
+.js .sheet[data-rv]{opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.js .sheet[data-rv].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .sheet[data-rv]{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto!important}.dcim-path.active,.dcim-pulse{animation:none!important}}
 
-/* ---------- cover ---------- */
-#cover .in{padding-bottom:0;position:relative;overflow:hidden}
-#cover .meta{display:flex;gap:10px;align-items:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
-#cover .meta i{width:28px;height:2px;background:var(--gold);display:block}
-#cover .h1{margin-top:clamp(18px,6cqi,34px)}
-#cover .h1 span{display:block;color:var(--gold)}
-#cover .lead{max-width:30ch}
-.cover-act{display:flex;align-items:center;gap:14px;margin-top:clamp(18px,6cqi,30px);flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .2s var(--ease),background .2s,box-shadow .2s}
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none;transition:transform .2s var(--ease),background .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn:active{transform:translateY(0) scale(.97)}
-.btn svg{width:18px;height:18px}
-.btn-gold{background:var(--gold);color:var(--ink);box-shadow:0 10px 24px -10px rgba(242,179,71,.7)}
-.btn-gold:hover{box-shadow:0 14px 30px -10px rgba(242,179,71,.85)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{background:var(--gold);color:var(--ink);box-shadow:0 10px 24px -10px rgba(242,179,71,.65)}
 .btn-wa{background:var(--wa);color:var(--wa-ink)}
-.btn-ghost{border:1.5px solid var(--line-d);color:#fff}
-.btn-ghost:hover{background:rgba(255,255,255,.08)}
-.hint{font-size:13px;color:var(--muted-d);display:flex;align-items:center;gap:8px}
-.hint svg{width:18px;height:18px;animation:nudge 1.6s var(--ease) infinite}
-@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
-.cover-art{position:relative;z-index:1;margin:auto calc(-1 * clamp(20px,6cqi,40px)) 0;padding-top:16px;overflow:hidden}
-.cover-art .photo{width:100%;aspect-ratio:1600/1027;object-fit:cover}
-.cover-art .badge{position:absolute;right:7%;bottom:14%;width:30%;filter:drop-shadow(0 14px 22px rgba(0,0,0,.35));animation:bob 5s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.cover-strip{position:relative;z-index:2;background:var(--gold);color:var(--ink);text-align:center;font-weight:800;letter-spacing:.06em;font-size:13px;padding:10px;margin:0 calc(-1 * clamp(20px,6cqi,40px))}
+.btn-ghost{border:1.5px solid var(--line-d);color:#fff;background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.11)}
+
+/* ---------- 01 COVER SHEET ---------- */
+#cover .sheet-in{padding-bottom:0;background:radial-gradient(600px 380px at 85% 12%, rgba(36,88,135,.45) 0%, transparent 65%),var(--navy)}
+.cover-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cover-id{display:flex;align-items:center;gap:12px}
+.cover-id img{width:clamp(40px,8cqi,56px);height:auto}
+.cover-id span{font-family:var(--f-disp);font-weight:800;font-size:clamp(14px,2.6cqi,18px);line-height:1.15}
+.cover-yr{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);padding:6px 12px;border-radius:999px;border:1px solid rgba(242,179,71,.35);background:rgba(242,179,71,.08);white-space:nowrap}
+#cover .h1{margin-top:clamp(28px,6.5cqi,56px)}
+#cover .h1 span{display:block;color:var(--gold)}
+#cover .lead{max-width:46ch}
+.cover-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:clamp(20px,4.5cqi,32px)}
+.cover-art{position:relative;margin:clamp(24px,5cqi,42px) calc(-1 * clamp(20px,5.5cqi,52px)) 0;overflow:hidden}
+.cover-art .photo{width:100%;aspect-ratio:1600/980;object-fit:cover}
+.cover-art .badge{position:absolute;right:6%;bottom:11%;width:clamp(92px,24cqi,175px);filter:drop-shadow(0 16px 24px rgba(0,0,0,.4));transition:transform .4s var(--ease)}
+.cover-art:hover .badge{transform:translateY(-6px)}
+.cover-strip{position:relative;z-index:2;background:var(--gold);color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px clamp(20px,5.5cqi,52px);margin:0 calc(-1 * clamp(20px,5.5cqi,52px));font-family:var(--f-disp);font-weight:800;font-size:clamp(11.5px,3cqi,13px);letter-spacing:.03em;white-space:nowrap}
 .cover-strip a{text-decoration:none}
 
-/* ---------- toc page ---------- */
-.toc-list{margin-top:clamp(12px,3.5cqi,22px);display:grid;gap:clamp(10px,3cqi,18px)}
-.toc-g h3{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);font-weight:700;padding-bottom:5px;border-bottom:2px solid var(--gold)}
+/* ---------- 02 DAFTAR ISI ---------- */
+.toc-grid{display:grid;gap:clamp(18px,3.5cqi,28px);margin-top:clamp(18px,3.5cqi,28px)}
+@media (min-width:600px){.toc-grid{grid-template-columns:1fr 1fr}}
+.toc-g.span2{grid-column:1 / -1}
+.toc-g h3{font-size:11.5px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-ink);padding-bottom:7px;border-bottom:2px solid var(--gold)}
 .toc-g ol{list-style:none}
-.toc-g a{display:flex;align-items:baseline;gap:10px;padding:clamp(5px,1dvh,9px) 2px;min-height:34px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;font-size:clamp(14px,3.8cqi,16.5px);transition:padding .25s var(--ease),color .2s}
-.toc-g a:hover{padding-left:8px;color:var(--navy-3)}
+.toc-g a{display:flex;align-items:baseline;gap:10px;padding:10px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;font-size:14.8px;transition:padding-left .22s var(--ease),color .2s}
+.toc-g a:hover{padding-left:10px;color:var(--navy-2)}
 .toc-g a .dots{flex:1;border-bottom:1.5px dotted rgba(16,42,67,.25);transform:translateY(-4px)}
-.toc-g a .n{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:500;font-size:13px}
+.toc-g a .n{font-family:var(--f-disp);font-weight:800;font-size:13px;color:var(--gold-ink);font-variant-numeric:tabular-nums}
 
-/* ---------- about ---------- */
-.about-photo{margin:clamp(18px,5cqi,28px) calc(-1 * clamp(20px,6cqi,40px)) 0;position:relative}
-.about-photo img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:70% 50%}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.chip{font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid var(--line-d);color:#E3EAF1}
+/* ---------- 03 MENGENAL KAMI ---------- */
+.wf-bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.wf-pill{padding:9px 14px;border-radius:999px;font-size:13px;font-weight:700;border:1px solid var(--line-d);color:#DCE7F2;background:rgba(255,255,255,.04);transition:all .2s var(--ease);min-height:40px}
+.wf-pill:hover{border-color:var(--gold)}
+.wf-pill[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.wf-note{margin-top:12px;padding:14px 16px;border-radius:var(--r-sm);background:rgba(255,255,255,.06);border-left:3px solid var(--gold);font-size:14px;color:#DCE6F0;line-height:1.55}
+.about-photo{margin:22px calc(-1 * clamp(20px,5.5cqi,52px)) 0;cursor:zoom-in;overflow:hidden}
+.about-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:70% 45%;transition:transform .6s var(--ease)}
+.about-photo:hover img{transform:scale(1.025)}
 
-/* ---------- timeline ---------- */
-.years{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,4cqi,26px);margin-top:clamp(18px,5cqi,28px)}
-.year b{display:block;font-weight:900;font-stretch:115%;font-size:clamp(42px,13cqi,76px);line-height:1;letter-spacing:-.03em;color:var(--navy);padding-bottom:10px;border-bottom:2px solid var(--gold)}
+/* ---------- 04 SEKILAS PERUSAHAAN ---------- */
+.years{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,4cqi,36px);margin-top:clamp(18px,3.5cqi,28px)}
+@media (max-width:440px){.years{grid-template-columns:1fr}}
+.year b{display:block;font-family:var(--f-disp);font-weight:900;font-size:clamp(44px,9cqi,68px);line-height:1;color:var(--navy);padding-bottom:10px;border-bottom:2.5px solid var(--gold);font-variant-numeric:tabular-nums}
 .year .p{margin-top:10px}
-.since{margin-top:clamp(18px,5cqi,26px);display:flex;align-items:center;gap:14px;background:var(--navy);color:#fff;border-radius:var(--r);padding:16px 18px}
-.since b{font-weight:900;font-stretch:115%;font-size:clamp(34px,10cqi,52px);line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
-.since span{font-size:14px;line-height:1.35;color:#D3DEE8}
-.vm{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
-.vm div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px}
-.vm h3{font-family:var(--f-serif);font-style:italic;font-weight:400;font-size:20px;color:var(--gold-ink)}
-.vm p{font-weight:800;font-size:clamp(13.5px,3.7cqi,16px);line-height:1.25;margin-top:4px;letter-spacing:.01em}
-.sign{margin:16px calc(-1 * clamp(20px,6cqi,40px)) 0}
+.since{margin-top:20px;display:flex;align-items:center;gap:16px;background:var(--navy);color:#fff;border-radius:var(--r-sm);padding:16px 20px}
+.since b{font-family:var(--f-disp);font-weight:900;font-size:clamp(34px,7cqi,48px);line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.since span{font-size:14.5px;color:#D5E1EC;line-height:1.4}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+@media (max-width:480px){.vm{grid-template-columns:1fr}}
+.vm div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:16px 18px}
+.vm h3{font-family:var(--f-serif);font-style:italic;font-weight:400;font-size:21px;color:var(--gold-ink)}
+.vm p{font-family:var(--f-disp);font-weight:850;font-size:clamp(16px,2.8cqi,20px);line-height:1.25;margin-top:4px;color:var(--ink)}
+.sign{margin:18px calc(-1 * clamp(20px,5.5cqi,52px)) 0}
 .sign img{width:100%;aspect-ratio:5/1;object-fit:cover}
 
-/* ---------- expertise ---------- */
-.xgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,3cqi,16px);margin-top:clamp(18px,5cqi,26px)}
-.xcard{background:rgba(255,255,255,.05);border:1px solid var(--line-d);border-radius:var(--r);padding:clamp(14px,4cqi,20px);display:flex;flex-direction:column;gap:8px;transition:transform .25s var(--ease),background .25s}
-.xcard:hover{transform:translateY(-2px);background:rgba(255,255,255,.08)}
-.xcard svg{width:30px;height:30px;color:var(--gold)}
-.xcard .h3{color:var(--gold);font-size:clamp(15px,4.1cqi,19px)}
-.xcard .p{font-size:clamp(13px,3.45cqi,15px)}
+/* ---------- 05 BIDANG KEAHLIAN ---------- */
+.xgrid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:clamp(18px,3.5cqi,28px)}
+@media (min-width:560px){.xgrid{grid-template-columns:1fr 1fr}}
+.xcard{text-align:left;width:100%;background:rgba(255,255,255,.045);border:1px solid var(--line-d);border-radius:var(--r-sm);padding:18px 20px;display:flex;flex-direction:column;gap:8px;transition:all .24s var(--ease)}
+.xcard:hover{background:rgba(255,255,255,.085);border-color:rgba(255,255,255,.25)}
+.xcard.active{background:var(--navy-2);border-color:var(--gold);box-shadow:0 14px 30px -18px rgba(0,0,0,.6)}
+.xcard .xhead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.xcard svg{width:26px;height:26px;color:var(--gold)}
+.xcard .xnum{font-family:var(--f-disp);font-size:12px;font-weight:700;color:var(--muted-d)}
+.xcard .h3{color:var(--gold)}
+.xcard .xgo{margin-top:6px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#fff;text-decoration:none;opacity:.85}
+.xcard .xgo:hover{color:var(--gold);opacity:1}
 
-/* ---------- products ---------- */
-.lineup{margin:clamp(14px,4cqi,22px) calc(-1 * clamp(20px,6cqi,40px)) 0}
-.lineup img{width:100%;aspect-ratio:1600/735;object-fit:cover}
-.plist{list-style:none;margin-top:clamp(12px,4cqi,20px);counter-reset:p}
-.plist a{display:flex;align-items:center;gap:12px;padding:10px 2px;min-height:44px;border-bottom:1px solid var(--line-d);text-decoration:none;font-weight:650;font-size:clamp(14.5px,4cqi,17px);transition:padding .25s var(--ease)}
-.plist a:hover{padding-left:8px}
-.plist a::before{counter-increment:p;content:counter(p,decimal-leading-zero);font-size:12px;font-weight:700;color:var(--gold);width:22px;font-variant-numeric:tabular-nums}
-.plist a::after{content:"";margin-left:auto;width:8px;height:8px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:rotate(45deg)}
+/* ---------- 06 PRODUK OVERVIEW ---------- */
+.lineup{margin:18px calc(-1 * clamp(20px,5.5cqi,52px)) 0;cursor:zoom-in;overflow:hidden}
+.lineup img{width:100%;aspect-ratio:1600/735;object-fit:cover;transition:transform .6s var(--ease)}
+.lineup:hover img{transform:scale(1.02)}
+.pidx{list-style:none;margin-top:18px;display:grid;gap:2px}
+@media (min-width:600px){.pidx{grid-template-columns:1fr 1fr;gap:4px 24px}}
+.pidx a{display:flex;align-items:center;gap:12px;padding:11px 4px;border-bottom:1px solid var(--line-d);text-decoration:none;font-weight:600;font-size:15px;transition:padding-left .22s var(--ease),color .2s}
+.pidx a:hover{padding-left:8px;color:var(--gold)}
+.pidx .n{font-family:var(--f-disp);font-size:12.5px;font-weight:800;color:var(--gold);width:24px}
+.pidx .arr{margin-left:auto;color:var(--gold);font-size:14px}
 
-.cards{display:grid;gap:clamp(10px,3cqi,16px);margin-top:clamp(16px,5cqi,26px)}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:42% 1fr;transition:transform .25s var(--ease),box-shadow .25s}
-.card:hover{transform:translateY(-2px);box-shadow:0 18px 30px -18px rgba(16,42,67,.35)}
-.dark .card,.card.inv{background:var(--navy);border-color:var(--line-d);color:#fff}
-.dark .card{background:rgba(255,255,255,.05)}
-.card.inv .p{color:#C2CFDC}
-.card.inv .model{color:var(--gold)}
-.card .pic{background:radial-gradient(100% 90% at 50% 40%,#fff 0%,var(--tile) 100%);display:grid;place-items:center;padding:clamp(10px,3cqi,18px);min-height:clamp(150px,44cqi,240px);cursor:zoom-in;overflow:hidden}
-.dark .card .pic,.card.inv .pic{background:radial-gradient(100% 90% at 50% 40%,#25537C 0%,#173C5E 100%)}
-.card .pic img{max-height:clamp(140px,42cqi,230px);width:auto;object-fit:contain;transition:transform .5s var(--ease)}
-.card:hover .pic img{transform:scale(1.03)}
-.card .body{padding:clamp(14px,4cqi,20px);display:flex;flex-direction:column;justify-content:center;gap:6px}
-.card .brandlogo{height:clamp(20px,6cqi,30px);width:auto;max-width:80%;object-fit:contain;object-position:left center;margin-bottom:4px}
-.card.stack{grid-template-columns:1fr}
-.card.stack .pic{min-height:0;aspect-ratio:2.1/1}
-.card.stack .pic img{max-height:100%}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,3cqi,16px)}
-.duo .card{grid-template-columns:1fr;grid-template-rows:auto 1fr}
-.duo .card .pic{min-height:0;aspect-ratio:5/4}
-.duo .card .pic img{max-height:100%}
-.stat{background:var(--navy);color:#fff;border-radius:var(--r);padding:clamp(14px,4cqi,20px);display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
-.stat b{font-weight:900;font-stretch:115%;font-size:clamp(38px,12cqi,64px);line-height:.9;letter-spacing:-.02em;color:var(--gold)}
-.stat b small{font-size:.45em;letter-spacing:0;margin-left:4px;color:#fff}
-.stat .p{color:#C9D5E1}
+/* ---------- PRODUCT SPREAD CARDS ---------- */
+.pstack{display:grid;gap:16px;margin-top:clamp(16px,3.2cqi,24px)}
+.pcard{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:1fr;transition:box-shadow .25s,transform .25s}
+@media (min-width:560px){.pcard{grid-template-columns:42% 1fr}}
+.pcard:hover{box-shadow:0 18px 34px -22px rgba(16,42,67,.32);transform:translateY(-2px)}
+.pcard .pic{position:relative;background:radial-gradient(100% 90% at 50% 45%,#fff 0%,var(--tile) 100%);display:grid;place-items:center;padding:18px;min-height:190px;cursor:zoom-in;overflow:hidden}
+.pcard .pic img{max-height:200px;width:auto;max-width:92%;object-fit:contain;transition:transform .5s var(--ease)}
+.pcard:hover .pic img{transform:scale(1.04)}
+.pcard .body{padding:clamp(16px,3cqi,24px);display:flex;flex-direction:column;justify-content:center;gap:8px}
+/* Original untouched transparent brand logos */
+.brandlogo{height:clamp(22px,4cqi,30px);width:auto;max-width:190px;object-fit:contain;object-position:left center}
+.brandlogo.tall{height:clamp(30px,5.5cqi,42px)}
+.zbadge{position:absolute;right:10px;bottom:10px;width:30px;height:30px;border-radius:999px;background:rgba(255,255,255,.9);border:1px solid var(--line);display:grid;place-items:center;color:var(--ink)}
+.zbadge svg{width:14px;height:14px}
+.specs{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.spec{font-size:12px;font-weight:650;padding:4px 10px;border-radius:999px;background:var(--cream);color:var(--ink);border:1px solid var(--line)}
 
-/* petir */
-.ese{display:grid;grid-template-columns:40% 1fr;gap:clamp(12px,4cqi,22px);align-items:center;margin-top:clamp(14px,4cqi,22px)}
-.ese .pic{cursor:zoom-in}
-.ese .pic img{width:100%;filter:drop-shadow(0 20px 26px rgba(0,0,0,.4))}
-.plist2{display:grid;gap:clamp(12px,4cqi,18px)}
-.plist2 > div{border-top:1px solid var(--line-d);padding-top:12px}
-.plist2 .eyebrow{font-size:16px}
-.plist2 .h3{color:var(--gold);margin:2px 0 4px}
+/* ---------- 08 CHILLER & CDU INTERACTIVE ---------- */
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.sbtn{padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;border:1px solid var(--line);background:var(--paper);color:var(--muted);transition:all .2s;min-height:38px}
+.sbtn:hover{border-color:var(--navy);color:var(--ink)}
+.sbtn.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.ch-grid{display:grid;gap:14px;margin-top:14px}
+.ch-hero{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:1fr}
+@media (min-width:580px){.ch-hero{grid-template-columns:1.2fr .8fr}}
+.ch-hero .pic{position:relative;background:radial-gradient(100% 90% at 50% 45%,#fff 0%,var(--tile) 100%);display:grid;place-items:center;padding:18px;cursor:zoom-in}
+.ch-hero .pic img{max-height:210px;object-fit:contain}
+.ch-hero .body{padding:20px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.ch-row{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:540px){.ch-row{grid-template-columns:1fr 1.15fr}}
+.stat-box{background:var(--navy);color:#fff;border-radius:var(--r);padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.stat-box b{font-family:var(--f-disp);font-weight:900;font-size:clamp(42px,8cqi,60px);line-height:.92;color:var(--gold)}
+.stat-box b small{font-size:.42em;color:#fff;margin-left:4px}
+.stat-box .p{color:#C8D6E3}
+.dim{opacity:.42;transition:opacity .25s}
 
-/* dcim */
-.dcim{margin-top:clamp(16px,5cqi,24px);background:var(--navy);border-radius:var(--r);padding:clamp(14px,4cqi,22px);color:#fff}
-.dcim svg{width:100%;height:auto;display:block}
-.dcim .flow{stroke-dasharray:6 10;animation:flow 1.2s linear infinite}
-@keyframes flow{to{stroke-dashoffset:-16}}
-.dcim .pulse{animation:pulse 2.4s var(--ease) infinite}
-@keyframes pulse{0%{r:42;opacity:.55}100%{r:64;opacity:0}}
-.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,3cqi,16px);margin-top:16px}
-.tri div{border-top:2px solid var(--gold);padding-top:10px}
-.tri .h3{font-size:clamp(14px,3.9cqi,18px)}
-.tri .p{font-size:clamp(12.5px,3.4cqi,15px);margin-top:4px}
+/* ---------- 09 FIRE SUPPRESSION SPLIT-BAND (Faithful to Slide 10) ---------- */
+.split-band-top{margin:18px calc(-1 * clamp(20px,5.5cqi,52px)) 0;padding:clamp(20px,4cqi,32px) clamp(20px,5.5cqi,52px);background:var(--navy);color:#fff;display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+@media (min-width:560px){.split-band-top{grid-template-columns:46% 1fr}}
+.split-band-top .pic{position:relative;cursor:zoom-in;display:grid;place-items:center}
+.split-band-top .pic img{max-height:220px;object-fit:contain;filter:drop-shadow(0 18px 24px rgba(0,0,0,.4));transition:transform .5s var(--ease)}
+.split-band-top .pic:hover img{transform:scale(1.03)}
+.split-band-bot{padding-top:clamp(20px,4cqi,32px);display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+@media (min-width:560px){.split-band-bot{grid-template-columns:1fr 44%}}
+.split-band-bot .pic{position:relative;cursor:zoom-in;display:grid;place-items:center}
+.split-band-bot .pic img{max-height:220px;object-fit:contain;transition:transform .5s var(--ease)}
+.split-band-bot .pic:hover img{transform:scale(1.03)}
 
-/* experience */
-.exp-hero{margin:clamp(14px,4cqi,22px) calc(-1 * clamp(20px,6cqi,40px)) 0;display:grid;grid-template-columns:1.55fr 1fr;gap:6px}
-.exp-hero img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;min-height:clamp(200px,60cqi,360px)}
-.gal{display:grid;gap:clamp(8px,2.5cqi,12px);margin-top:clamp(14px,4cqi,22px)}
-.gal .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,2.5cqi,12px)}
-.ph{position:relative;border-radius:var(--r-sm);overflow:hidden;cursor:zoom-in;background:var(--tile)}
+/* ---------- 11 UPS & BATERAI ---------- */
+.duo{display:grid;grid-template-columns:1fr;gap:16px;margin-top:clamp(16px,3.2cqi,24px)}
+@media (min-width:560px){.duo{grid-template-columns:1fr 1fr}}
+.duo .pcard{grid-template-columns:1fr}
+.duo .pcard .pic{min-height:210px}
+
+/* ---------- 12 PROTEKSI PETIR ---------- */
+.ese-grid{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;margin-top:18px}
+@media (min-width:580px){.ese-grid{grid-template-columns:40% 1fr}}
+.ese-pic{position:relative;display:grid;place-items:center;cursor:zoom-in}
+.ese-pic img{max-height:300px;object-fit:contain;filter:drop-shadow(0 20px 26px rgba(0,0,0,.45))}
+.layers{display:grid;gap:10px}
+.layer{width:100%;text-align:left;padding:15px 18px;border-radius:var(--r-sm);border:1px solid var(--line-d);background:rgba(255,255,255,.04);transition:all .22s var(--ease)}
+.layer:hover{background:rgba(255,255,255,.08)}
+.layer.active{background:var(--navy-2);border-color:var(--gold)}
+.layer .eyebrow{font-size:17px}
+.layer .h3{color:#fff;margin:2px 0 4px}
+.layer.active .h3{color:var(--gold)}
+
+/* ---------- 13 DCIM INTERACTIVE ---------- */
+.dcim-box{margin-top:18px;background:var(--navy);border-radius:var(--r);padding:clamp(16px,3.5cqi,28px);color:#fff}
+.dcim-svg{width:100%;height:auto;display:block}
+.dcim-node{cursor:pointer}
+.dcim-node rect{transition:fill .25s,stroke .25s}
+.dcim-node:hover rect{stroke:var(--gold)}
+.dcim-node.active rect{fill:rgba(242,179,71,.18);stroke:var(--gold);stroke-width:2}
+.dcim-path{stroke:rgba(255,255,255,.22);stroke-width:2;transition:stroke .25s}
+.dcim-path.active{stroke:var(--gold);stroke-width:2.6;stroke-dasharray:6 9;animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-15}}
+.dcim-pulse{animation:pulse 2.4s var(--ease) infinite;transform-origin:345px 95px}
+@keyframes pulse{0%{r:40;opacity:.5}100%{r:62;opacity:0}}
+.tri{display:grid;grid-template-columns:1fr;gap:10px;margin-top:16px}
+@media (min-width:560px){.tri{grid-template-columns:repeat(3,1fr)}}
+.tri button{text-align:left;padding:14px 16px;border-radius:var(--r-sm);background:var(--paper);border:1px solid var(--line);border-top:3px solid rgba(16,42,67,.18);transition:all .22s var(--ease)}
+.tri button:hover{border-top-color:var(--gold)}
+.tri button.active{background:var(--navy);color:#fff;border-color:var(--navy);border-top-color:var(--gold)}
+.tri button.active .h3{color:var(--gold)}
+.tri button.active .p{color:#C8D6E3}
+
+/* ---------- 14 PENGALAMAN PROYEK ---------- */
+.pgal{display:grid;gap:12px;margin-top:16px}
+.pgal-2{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:520px){.pgal-2{grid-template-columns:1fr 1fr}}
+.ph{position:relative;border-radius:var(--r-sm);overflow:hidden;cursor:zoom-in;background:var(--tile);border:1px solid var(--line)}
+.ph.hidden{display:none}
 .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
 .ph:hover img{transform:scale(1.03)}
-.ph .tag{position:absolute;left:10px;bottom:10px;background:rgba(13,33,53,.82);backdrop-filter:blur(6px);color:#fff;font-size:12px;font-weight:650;padding:6px 10px;border-radius:999px;letter-spacing:.01em}
-.ph.big{aspect-ratio:3/2}
-.ph.wide{aspect-ratio:2/1}
+.ph.wide{aspect-ratio:16/9}
 .ph.sm{aspect-ratio:4/3}
-.gal-note{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(14px,3.9cqi,17px);margin-top:4px}
-.gal-note::before{content:"";width:22px;height:2px;background:var(--gold)}
+.ph .cap{position:absolute;left:10px;bottom:10px;right:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;pointer-events:none}
+.ph .cap span{background:rgba(13,34,54,.84);backdrop-filter:blur(6px);color:#fff;font-size:12.5px;font-weight:650;padding:6px 12px;border-radius:999px}
+.ph .cap b{background:var(--gold);color:var(--ink);font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
 
-/* references */
-.refbox{margin-top:clamp(14px,4cqi,22px);background:#fff;border-radius:var(--r);border:1px solid var(--line);padding:clamp(8px,2.5cqi,14px);cursor:zoom-in;position:relative;transition:box-shadow .25s}
-.refbox:hover{box-shadow:0 18px 30px -18px rgba(16,42,67,.35)}
+/* ---------- 15 REFERENSI PEKERJAAN ---------- */
+.refwrap{margin-top:16px;display:grid;gap:14px}
+.refbox{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(10px,2.5cqi,18px);cursor:zoom-in;position:relative;transition:box-shadow .25s}
+.refbox:hover{box-shadow:0 16px 32px -20px rgba(16,42,67,.3)}
+.refbox.hidden{display:none}
 .refbox img{width:100%;height:auto}
-.zoomhint{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:6px;background:var(--navy);color:#fff;font-size:12px;font-weight:650;padding:7px 11px;border-radius:999px}
-.zoomhint svg{width:14px;height:14px}
+.refpill{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;font-size:12px;font-weight:700;padding:7px 12px;border-radius:999px}
+.refpill svg{width:14px;height:14px}
 
-/* contact */
-.clist{margin-top:clamp(16px,5cqi,24px);border-top:2px solid var(--gold)}
-.crow{display:grid;grid-template-columns:clamp(96px,28cqi,150px) 1fr;gap:12px;padding:clamp(8px,2.2cqi,12px) 0;border-bottom:1px solid var(--line-d);align-items:start}
-.crow .eyebrow{font-size:16px;padding-top:2px}
-.crow .v{font-size:clamp(14px,3.9cqi,16.5px);line-height:1.45;color:#E8EEF4}
-.crow .v a{text-decoration:none;border-bottom:1px solid rgba(242,179,71,.5);transition:border-color .2s,color .2s}
+/* ---------- 16 HUBUNGI KAMI (Back Cover) ---------- */
+.clist{margin-top:18px;border-top:2px solid var(--gold)}
+.crow{display:grid;grid-template-columns:138px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line-d);align-items:start}
+@media (max-width:480px){.crow{grid-template-columns:1fr;gap:4px}}
+.crow .eyebrow{font-size:17px}
+.crow .v{font-size:15px;line-height:1.5;color:#EAF1F7}
+.crow .v a{text-decoration:none;border-bottom:1px solid rgba(242,179,71,.45);transition:color .2s,border-color .2s}
 .crow .v a:hover{color:var(--gold);border-color:var(--gold)}
-.maplink{display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-size:13px;font-weight:650;color:var(--gold)!important;border:0!important}
+.maplink{display:inline-flex;align-items:center;gap:6px;margin-top:5px;font-size:13px;font-weight:700;color:var(--gold)!important;border:0!important}
 .maplink svg{width:14px;height:14px}
 .tels{display:flex;flex-wrap:wrap;gap:6px 14px}
-.c-act{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-.c-act .btn{width:100%;padding:0 12px;font-size:14.5px}
-.c-art{margin:12px auto 0;width:min(74%,290px)}
-@media (max-height:740px){.c-art{display:none}}
+.c-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.c-art{margin:24px auto 0;width:min(76%,360px)}
 
-/* ---------- controls ---------- */
-.ctl{position:fixed;inset:auto 0 0;height:calc(var(--ctl) + env(safe-area-inset-bottom));padding:0 max(10px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(10px,env(safe-area-inset-left));display:flex;align-items:center;gap:8px;z-index:30;background:var(--navy);color:#fff}
-@media (min-width:860px) and (min-aspect-ratio:1/1){.ctl{background:transparent;max-width:720px;margin:0 auto}}
-.ctl .mid{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px;padding:0 6px}
-.ctl .ttl{font-size:13px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#E3EAF1}
-.prog{height:3px;background:rgba(255,255,255,.14);border-radius:3px;overflow:hidden}
-.prog i{display:block;height:100%;width:0;background:var(--gold);border-radius:3px;transition:width .5s var(--ease)}
-.ctl .ibtn{background:rgba(255,255,255,.07)}
-.ctl .ibtn:hover{background:rgba(255,255,255,.14)}
-.ctl .ibtn[disabled]{opacity:.3;pointer-events:none}
-.wa-pill{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px 0 12px;border-radius:999px;background:var(--wa);color:var(--wa-ink);font-weight:800;font-size:14px;text-decoration:none;transition:transform .2s var(--ease)}
-.wa-pill:hover{transform:translateY(-2px)}
-.wa-pill:active{transform:scale(.96)}
-.wa-pill svg{width:20px;height:20px}
-
-/* ---------- drawer / sheet ---------- */
-.scrim{position:fixed;inset:0;background:rgba(5,15,26,.55);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+/* ---------- Overlays: TOC Drawer, Share Sheet, Lightbox, Toast ---------- */
+.scrim{position:fixed;inset:0;background:rgba(4,12,22,.6);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .28s;z-index:50}
 .scrim.on{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,92vw);background:var(--cream);z-index:41;transform:translateX(102%);transition:transform .45s var(--ease);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(380px,90vw);background:var(--cream);color:var(--ink);z-index:51;transform:translateX(104%);transition:transform .38s var(--ease);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
 .drawer.on{transform:none}
-.drawer header{display:flex;align-items:center;justify-content:space-between;padding:14px 14px 10px 22px;border-bottom:1px solid var(--line)}
-.drawer header b{font-weight:850;font-size:20px;font-stretch:108%}
+.drawer header{display:flex;align-items:center;justify-content:space-between;padding:14px 14px 12px 22px;border-bottom:1px solid var(--line)}
+.drawer header b{font-family:var(--f-disp);font-weight:850;font-size:19px}
+.drawer header button{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(16,42,67,.07)}
 .drawer nav{overflow-y:auto;padding:8px 14px 24px}
-.drawer .grp{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);font-weight:700;padding:16px 8px 6px}
-.drawer a{display:flex;gap:12px;align-items:center;padding:10px 8px;min-height:46px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;transition:background .2s}
-.drawer a:hover{background:rgba(16,42,67,.06)}
+.drawer .grp{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-ink);font-weight:800;padding:14px 8px 6px}
+.drawer a{display:flex;gap:12px;align-items:center;padding:10px;min-height:44px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14.5px;transition:background .2s}
+.drawer a:hover{background:rgba(16,42,67,.07)}
 .drawer a.cur{background:var(--navy);color:#fff}
-.drawer a .n{width:26px;font-variant-numeric:tabular-nums;font-size:12.5px;color:var(--muted);font-weight:700}
+.drawer a .n{width:24px;font-family:var(--f-disp);font-size:12.5px;font-weight:800;color:var(--muted)}
 .drawer a.cur .n{color:var(--gold)}
-.sheet{position:fixed;left:50%;bottom:0;width:min(440px,100vw);transform:translate(-50%,105%);background:var(--cream);border-radius:22px 22px 0 0;z-index:41;transition:transform .45s var(--ease);padding:10px 18px calc(18px + env(safe-area-inset-bottom))}
-.sheet.on{transform:translate(-50%,0)}
-.sheet .grab{width:40px;height:4px;border-radius:4px;background:rgba(16,42,67,.2);margin:0 auto 14px}
-.sheet h2{font-weight:850;font-size:20px;font-stretch:108%}
-.sheet p{font-size:13.5px;color:var(--muted);margin:4px 0 14px}
-.sheet .opt{display:flex;align-items:center;gap:14px;width:100%;padding:12px;min-height:56px;border-radius:14px;text-align:left;text-decoration:none;font-weight:650;font-size:15px;transition:background .2s}
-.sheet .opt:hover{background:rgba(16,42,67,.06)}
-.sheet .opt small{display:block;font-weight:500;font-size:12.5px;color:var(--muted);margin-top:2px}
-.sheet .opt .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--navy);color:#fff}
-.sheet .opt .ic.g{background:var(--wa);color:var(--wa-ink)}
-.sheet .opt .ic svg{width:20px;height:20px}
 
-/* lightbox */
-.lb{position:fixed;inset:0;z-index:50;background:rgba(6,16,27,.94);display:none;flex-direction:column}
+.sh-modal{position:fixed;left:50%;bottom:0;width:min(440px,100vw);transform:translate(-50%,106%);background:var(--cream);color:var(--ink);border-radius:24px 24px 0 0;z-index:51;transition:transform .38s var(--ease);padding:12px 20px calc(22px + env(safe-area-inset-bottom))}
+.sh-modal.on{transform:translate(-50%,0)}
+.sh-modal .grab{width:42px;height:4px;border-radius:4px;background:rgba(16,42,67,.2);margin:0 auto 14px}
+.sh-modal h2{font-family:var(--f-disp);font-weight:850;font-size:20px}
+.sh-modal p{font-size:13.5px;color:var(--muted);margin:4px 0 14px}
+.sh-modal .opt{display:flex;align-items:center;gap:14px;width:100%;padding:12px;min-height:56px;border-radius:14px;text-align:left;text-decoration:none;font-weight:700;font-size:15px;transition:background .2s}
+.sh-modal .opt:hover{background:rgba(16,42,67,.06)}
+.sh-modal .opt small{display:block;font-weight:500;font-size:12.5px;color:var(--muted);margin-top:2px}
+.sh-modal .opt .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--navy);color:#fff}
+.sh-modal .opt .ic.g{background:var(--wa);color:var(--wa-ink)}
+.sh-modal .opt .ic svg{width:20px;height:20px}
+
+.lb{position:fixed;inset:0;z-index:60;background:rgba(5,14,24,.94);display:none;flex-direction:column}
 .lb.on{display:flex}
-.lb .top{display:flex;justify-content:space-between;align-items:center;padding:calc(8px + env(safe-area-inset-top)) 10px 8px 18px;color:#fff;font-size:13px}
-.lb .stage{flex:1;overflow:auto;display:grid;place-items:center;touch-action:pan-x pan-y pinch-zoom;cursor:zoom-in}
-.lb .stage img{max-width:94vw;max-height:calc(100dvh - 90px);object-fit:contain;transition:max-width .3s var(--ease)}
+.lb .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px 20px;color:#fff;font-size:13.5px}
+.lb .top span{color:#C8D6E3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lb .stage{flex:1;overflow:auto;display:grid;place-items:center;padding:16px;cursor:zoom-in;touch-action:pan-x pan-y pinch-zoom}
+.lb .stage img{max-width:92vw;max-height:calc(100dvh - 100px);object-fit:contain;border-radius:10px}
 .lb.z .stage{place-items:start;cursor:zoom-out}
-.lb.z .stage img{max-width:none;max-height:none;width:220vw}
-.lb.light .stage img{background:#fff;border-radius:8px}
+.lb.z .stage img{max-width:none;max-height:none;width:210vw}
+.lb.light .stage img{background:#fff;padding:12px}
 
-.toast{position:fixed;left:50%;bottom:calc(var(--ctl) + 20px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:all .35s var(--ease);z-index:60;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:all .3s var(--ease);z-index:70;box-shadow:0 12px 30px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.15)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-
-@media (max-width:360px){
-  .brand span{display:none}
-  .xgrid,.vm{grid-template-columns:1fr}
-  .wa-pill span{display:none}.wa-pill{padding:0 12px}
-}
 </style>
 </head>
 <body>
-<a class="sr" href="#deck">Lewati ke isi</a>
+<a class="sr" href="#doc">Lewati ke isi company profile</a>
 
-<header class="bar">
-  <a class="brand" href="#cover" data-go="cover" aria-label="PT Matur Nuwun Nusantara, ke sampul">
-    <img src="img/logo.webp" alt="" width="34" height="35">
-    <span>PT Matur Nuwun<br>Nusantara</span>
-  </a>
-  <div class="bar-r">
-    <span class="count" aria-live="polite"><b id="cur">01</b> / <span id="tot">20</span></span>
-    <button class="ibtn" id="btnShare" aria-label="Bagikan profil">
+<!-- SLIM DOCUMENT HUD -->
+<header class="hud">
+  <div class="hud-l">
+    <a class="hud-logo" href="#cover" aria-label="Ke sampul Company Profile">
+      <img src="img/logo.webp" alt="" width="30" height="31">
+    </a>
+    <div class="hud-pos">
+      <span class="hud-num"><b id="hudCur">01</b> / 16</span>
+      <span class="hud-ttl" id="hudTtl">Sampul</span>
+    </div>
+  </div>
+  <div class="hud-r">
+    <button class="hbtn" id="btnToc" type="button" aria-label="Buka Daftar Isi" aria-expanded="false" aria-controls="drawer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      <span class="lbl">Daftar Isi</span>
+    </button>
+    <button class="hbtn ic-only" id="btnShare" type="button" aria-label="Bagikan Company Profile">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
     </button>
-    <button class="ibtn" id="btnToc" aria-label="Buka daftar isi" aria-expanded="false" aria-controls="drawer">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-    </button>
+    <a class="hbtn wa" id="hudWa" href="https://wa.me/628211019783?text=Halo%20PT%20Matur%20Nuwun%20Nusantara%2C%20saya%20telah%20membaca%20company%20profile%20digital%20Anda." target="_blank" rel="noopener" aria-label="Chat via WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>
+      <span class="lbl">WhatsApp</span>
+    </a>
   </div>
+  <div class="prog"><i id="progBar"></i></div>
 </header>
 
-<main class="deck" id="deck" tabindex="-1">
+<!-- DESKTOP VERTICAL CHAPTER SCRUBBER -->
+<nav class="rail" id="rail" aria-label="Lompat halaman company profile"></nav>
 
-  <!-- 01 COVER -->
-  <section class="page dark" id="cover" data-title="Sampul" data-group="Pembuka">
-    <div class="in">
-      <div class="meta rv" style="--i:0"><i></i>Profil Perusahaan · Sejak 1987</div>
-      <h1 class="h1 rv" style="--i:1">Company <span>Profile</span></h1>
-      <p class="lead rv" style="--i:2">Infrastruktur pusat data dan fasilitas kritis: precision cooling, daya cadangan, dan proteksi kebakaran.</p>
-      <div class="cover-act rv" style="--i:3">
-        <button class="btn btn-gold" data-go="daftar-isi">Buka profil
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </button>
-        <span class="hint">atau geser
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
+<!-- VERTICAL INTERACTIVE COMPANY PROFILE SHEETS -->
+<main class="doc" id="doc">
+
+  <!-- 01 SAMPUL -->
+  <article class="sheet dark" id="cover" data-title="Sampul" data-group="Pembuka">
+    <div class="sheet-in">
+      <div class="cover-top">
+        <div class="cover-id">
+          <img src="img/logo.webp" alt="Logo PT Matur Nuwun Nusantara" width="56" height="58">
+          <span>PT Matur Nuwun<br>Nusantara</span>
+        </div>
+        <span class="cover-yr">Sejak 1987</span>
       </div>
-      <div class="cover-art rv" style="--i:2">
-        <img class="photo" src="img/cover.webp" alt="Koridor ruang panel listrik dengan kabel daya merah di tray atas" width="1600" height="1027">
+      <h1 class="h1">Company <span>Profile</span></h1>
+      <p class="lead">Solusi infrastruktur pusat data dan fasilitas kritis: precision cooling, daya cadangan, proteksi kebakaran, proteksi petir, dan monitoring DCIM.</p>
+      <div class="cover-act">
+        <a class="btn btn-gold" href="#daftar-isi">Buka Daftar Isi
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#kontak">Hubungi Kami</a>
+      </div>
+      <div class="cover-art">
+        <img class="photo" src="img/cover.webp" alt="Koridor ruang panel listrik fasilitas kritis dengan jalur kabel merah" width="1600" height="1027">
         <img class="badge" src="img/badge.webp" alt="Generator aerosol FirePro" width="480" height="480">
       </div>
-      <div class="cover-strip"><a href="https://www.maturnuwun.co.id" target="_blank" rel="noopener">www.maturnuwun.co.id</a></div>
-    </div>
-  </section>
-
-  <!-- 02 TOC -->
-  <section class="page" id="daftar-isi" data-title="Daftar Isi" data-group="Pembuka">
-    <div class="in">
-      <p class="eyebrow">Isi profil</p>
-      <h2 class="h2">Daftar Isi</h2>
-      <div class="toc-list">
-        <div class="toc-g rv" style="--i:0"><h3>Tentang Kami</h3><ol>
-          <li><a href="#mengenal-kami">Mengenal Kami<span class="dots"></span><span class="n">03</span></a></li>
-          <li><a href="#sekilas">Sekilas Perusahaan<span class="dots"></span><span class="n">04</span></a></li>
-          <li><a href="#keahlian">Bidang Keahlian<span class="dots"></span><span class="n">05</span></a></li>
-        </ol></div>
-        <div class="toc-g rv" style="--i:1"><h3>Produk Kami</h3><ol>
-          <li><a href="#precision-ac">Precision Air Conditioning<span class="dots"></span><span class="n">07</span></a></li>
-          <li><a href="#chiller">Chiller &amp; CDU<span class="dots"></span><span class="n">08</span></a></li>
-          <li><a href="#fire-suppression">Fire Suppression System<span class="dots"></span><span class="n">09</span></a></li>
-          <li><a href="#fire-alarm">Fire Alarm System<span class="dots"></span><span class="n">10</span></a></li>
-          <li><a href="#ups-baterai">UPS dan Baterai<span class="dots"></span><span class="n">11</span></a></li>
-          <li><a href="#proteksi-petir">Proteksi Petir<span class="dots"></span><span class="n">12</span></a></li>
-          <li><a href="#monitoring">Monitoring Data Center<span class="dots"></span><span class="n">13</span></a></li>
-        </ol></div>
-        <div class="toc-g rv" style="--i:2"><h3>Pengalaman</h3><ol>
-          <li><a href="#proyek-pendinginan">Proyek Pendinginan Perangkat<span class="dots"></span><span class="n">15</span></a></li>
-          <li><a href="#proyek-kebakaran">Proyek Proteksi Kebakaran<span class="dots"></span><span class="n">16</span></a></li>
-          <li><a href="#referensi-1">Referensi Pekerjaan<span class="dots"></span><span class="n">17</span></a></li>
-          <li><a href="#kontak">Hubungi Kami<span class="dots"></span><span class="n">20</span></a></li>
-        </ol></div>
+      <div class="cover-strip">
+        <a href="https://www.maturnuwun.co.id" target="_blank" rel="noopener">www.maturnuwun.co.id</a>
+        <span>Jakarta Selatan · Indonesia</span>
       </div>
     </div>
-  </section>
+  </article>
 
-  <!-- 03 ABOUT -->
-  <section class="page dark" id="mengenal-kami" data-title="Mengenal Kami" data-group="Tentang Kami">
-    <div class="in">
+  <!-- 02 DAFTAR ISI -->
+  <article class="sheet" id="daftar-isi" data-title="Daftar Isi" data-group="Pembuka" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Daftar Isi</span>
+      </div>
+      <p class="eyebrow">Navigasi interaktif · Ketuk bagian untuk langsung melompat</p>
+      <h2 class="h2">Daftar Isi</h2>
+      <div class="toc-grid">
+        <div class="toc-g">
+          <h3>Tentang Kami</h3>
+          <ol>
+            <li><a href="#mengenal-kami">Mengenal Kami<span class="dots"></span><span class="n">03</span></a></li>
+            <li><a href="#sekilas">Sekilas Perusahaan<span class="dots"></span><span class="n">04</span></a></li>
+            <li><a href="#keahlian">Bidang Keahlian<span class="dots"></span><span class="n">05</span></a></li>
+          </ol>
+        </div>
+        <div class="toc-g">
+          <h3>Pengalaman &amp; Kontak</h3>
+          <ol>
+            <li><a href="#pengalaman">Pengalaman Proyek<span class="dots"></span><span class="n">14</span></a></li>
+            <li><a href="#referensi">Referensi Pekerjaan<span class="dots"></span><span class="n">15</span></a></li>
+            <li><a href="#kontak">Hubungi Kami<span class="dots"></span><span class="n">16</span></a></li>
+          </ol>
+        </div>
+        <div class="toc-g span2">
+          <h3>Produk Kami</h3>
+          <ol>
+            <li><a href="#produk">Ikhtisar Produk Kami<span class="dots"></span><span class="n">06</span></a></li>
+            <li><a href="#precision-ac">Precision Air Conditioning System<span class="dots"></span><span class="n">07</span></a></li>
+            <li><a href="#chiller">Chiller &amp; Coolant Distribution Unit (CDU)<span class="dots"></span><span class="n">08</span></a></li>
+            <li><a href="#fire-suppression">Fire Suppression System<span class="dots"></span><span class="n">09</span></a></li>
+            <li><a href="#fire-alarm">Fire Alarm System<span class="dots"></span><span class="n">10</span></a></li>
+            <li><a href="#ups-baterai">UPS dan Baterai<span class="dots"></span><span class="n">11</span></a></li>
+            <li><a href="#proteksi-petir">Proteksi Petir<span class="dots"></span><span class="n">12</span></a></li>
+            <li><a href="#monitoring">Monitoring Data Center (DCIM)<span class="dots"></span><span class="n">13</span></a></li>
+          </ol>
+        </div>
+      </div>
+      <div class="folio"><span>www.maturnuwun.co.id</span><b>02</b></div>
+    </div>
+  </article>
+
+  <!-- 03 MENGENAL KAMI -->
+  <article class="sheet dark" id="mengenal-kami" data-title="Mengenal Kami" data-group="Tentang Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo.webp" alt="" width="26" height="27">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Tentang Kami</span>
+      </div>
       <p class="eyebrow">Profil perusahaan</p>
       <h2 class="h2">Mengenal Kami</h2>
-      <p class="lead rv" style="--i:0">PT Matur Nuwun Nusantara menyediakan solusi infrastruktur untuk pusat data dan fasilitas kritis. Berkantor di Jakarta Selatan, kami menangani precision cooling, daya cadangan, dan proteksi kebakaran.</p>
-      <p class="lead rv" style="--i:1">Tim mekanikal, elektrikal, dan TI mendampingi pemilik fasilitas dari survei lokasi dan desain hingga instalasi. Setiap sistem kami sesuaikan dengan kebutuhan fasilitas dan peralatannya.</p>
-      <div class="chips rv" style="--i:2"><span class="chip">Survei lokasi</span><span class="chip">Desain</span><span class="chip">Instalasi</span><span class="chip">Pendampingan</span></div>
-      <div class="about-photo rv" style="--i:3"><img src="img/team.webp" alt="Dua anggota tim PT Matur Nuwun Nusantara di koridor kantor" loading="lazy" width="1400" height="782"></div>
-    </div>
-  </section>
+      <p class="lead">PT Matur Nuwun Nusantara menyediakan solusi infrastruktur untuk pusat data dan fasilitas kritis. Berkantor di Jakarta Selatan, kami menangani precision cooling, daya cadangan, dan proteksi kebakaran.</p>
+      <p class="lead">Tim mekanikal, elektrikal, dan TI mendampingi pemilik fasilitas dari survei lokasi dan desain hingga instalasi. Kami menyesuaikan setiap sistem dengan kebutuhan fasilitas dan peralatannya.</p>
 
-  <!-- 04 SEKILAS -->
-  <section class="page" id="sekilas" data-title="Sekilas Perusahaan" data-group="Tentang Kami">
-    <div class="in">
+      <div class="wf-bar" role="tablist" aria-label="Tahapan pendampingan">
+        <button class="wf-pill" role="tab" aria-selected="true" data-wf="0">01 · Survei Lokasi</button>
+        <button class="wf-pill" role="tab" aria-selected="false" data-wf="1">02 · Desain Sistem</button>
+        <button class="wf-pill" role="tab" aria-selected="false" data-wf="2">03 · Instalasi</button>
+        <button class="wf-pill" role="tab" aria-selected="false" data-wf="3">04 · Integrasi &amp; Pendampingan</button>
+      </div>
+      <div class="wf-note" id="wfNote">Evaluasi kebutuhan ruang, beban daya, profil panas perangkat, serta potensi risiko kebakaran langsung di lokasi fasilitas.</div>
+
+      <div class="about-photo" data-zoom data-caption="Tim PT Matur Nuwun Nusantara">
+        <img src="img/team.webp" alt="Dua anggota tim PT Matur Nuwun Nusantara di koridor kantor" loading="lazy" width="1400" height="782">
+      </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>03</b></div>
+    </div>
+  </article>
+
+  <!-- 04 SEKILAS PERUSAHAAN -->
+  <article class="sheet" id="sekilas" data-title="Sekilas Perusahaan" data-group="Tentang Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Tentang Kami</span>
+      </div>
       <p class="eyebrow">Sekilas tentang</p>
       <h2 class="h2">Perusahaan</h2>
       <div class="years">
-        <div class="year rv" style="--i:0"><b>1987</b><p class="p">Mulai bergerak di bidang infrastruktur fasilitas kritis.</p></div>
-        <div class="year rv" style="--i:1"><b>1999</b><p class="p">Mulai mengembangkan layanan pendinginan untuk pusat data.</p></div>
+        <div class="year"><b>1987</b><p class="p">Mulai bergerak di bidang infrastruktur fasilitas kritis.</p></div>
+        <div class="year"><b>1999</b><p class="p">Mulai mengembangkan layanan pendinginan untuk pusat data.</p></div>
       </div>
-      <div class="since rv" style="--i:2"><b id="yrs">39</b><span>tahun menangani infrastruktur fasilitas kritis di Indonesia</span></div>
-      <div class="vm rv" style="--i:3">
-        <div><h3>Visi</h3><p>Selalu memberi solusi terbaik</p></div>
-        <div><h3>Misi</h3><p>Menjadi mitra kerja bersahabat</p></div>
+      <div class="since"><b id="yrs">39</b><span>tahun pengalaman menangani infrastruktur pusat data dan fasilitas kritis di Indonesia.</span></div>
+      <div class="vm">
+        <div><h3>Visi</h3><p>SELALU MEMBERI SOLUSI TERBAIK</p></div>
+        <div><h3>Misi</h3><p>MENJADI MITRA KERJA BERSAHABAT</p></div>
       </div>
-      <div class="sign rv" style="--i:4"><img src="img/signage.webp" alt="Papan nama PT Matur Nuwun Nusantara" loading="lazy" width="1400" height="280"></div>
+      <div class="sign"><img src="img/signage.webp" alt="Papan nama PT Matur Nuwun Nusantara" loading="lazy" width="1400" height="280"></div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>04</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 05 KEAHLIAN -->
-  <section class="page dark" id="keahlian" data-title="Bidang Keahlian" data-group="Tentang Kami">
-    <div class="in">
-      <p class="eyebrow">Yang kami kerjakan</p>
+  <!-- 05 BIDANG KEAHLIAN -->
+  <article class="sheet dark" id="keahlian" data-title="Bidang Keahlian" data-group="Tentang Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo.webp" alt="" width="26" height="27">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Tentang Kami</span>
+      </div>
+      <p class="eyebrow">Kompetensi terpadu</p>
       <h2 class="h2">Bidang Keahlian</h2>
       <p class="lead">Desain pusat data mencakup kebutuhan ruang, daya, pendinginan, jaringan, dan proteksi kebakaran.</p>
-      <div class="xgrid">
-        <div class="xcard rv" style="--i:0">
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="4" width="10" height="10" rx="1.5"/><rect x="18" y="4" width="10" height="10" rx="1.5"/><rect x="4" y="18" width="10" height="10" rx="1.5"/><path d="M23 18v10M18 23h10"/></svg>
-          <h3 class="h3">Perencanaan fasilitas</h3><p class="p">Perencanaan kapasitas, desain modular dan edge data center, optimasi desain, serta migrasi infrastruktur.</p>
+      <div class="xgrid" id="xgrid">
+        <div class="xcard active" tabindex="0">
+          <div class="xhead">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="4" width="10" height="10" rx="1.5"/><rect x="18" y="4" width="10" height="10" rx="1.5"/><rect x="4" y="18" width="10" height="10" rx="1.5"/><path d="M23 18v10M18 23h10"/></svg>
+            <span class="xnum">01</span>
+          </div>
+          <h3 class="h3">Perencanaan fasilitas</h3>
+          <p class="p">Perencanaan kapasitas, desain modular dan edge data center, optimasi desain, serta migrasi infrastruktur.</p>
+          <a class="xgo" href="#produk">Lihat jajaran solusi →</a>
         </div>
-        <div class="xcard rv" style="--i:1">
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M18 3 7 18h8l-2 11 12-16h-8l1-10z"/></svg>
-          <h3 class="h3">Kelistrikan</h3><p class="p">Distribusi daya, UPS, baterai, dan generator untuk menjaga pasokan listrik ke peralatan.</p>
+        <div class="xcard" tabindex="0">
+          <div class="xhead">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M18 3 7 18h8l-2 11 12-16h-8l1-10z"/></svg>
+            <span class="xnum">02</span>
+          </div>
+          <h3 class="h3">Kelistrikan</h3>
+          <p class="p">Distribusi daya, UPS, baterai, dan generator untuk menjaga pasokan listrik ke peralatan.</p>
+          <a class="xgo" href="#ups-baterai">Lihat UPS &amp; Proteksi Petir →</a>
         </div>
-        <div class="xcard rv" style="--i:2">
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 3v26M5 9.5l22 13M27 9.5l-22 13"/><path d="m12 5 4 3 4-3M12 27l4-3 4 3"/></svg>
-          <h3 class="h3">Mekanikal dan proteksi</h3><p class="p">Precision cooling, fire alarm, dan fire suppression untuk ruang peralatan dan panel.</p>
+        <div class="xcard" tabindex="0">
+          <div class="xhead">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 3v26M5 9.5l22 13M27 9.5l-22 13"/><path d="m12 5 4 3 4-3M12 27l4-3 4 3"/></svg>
+            <span class="xnum">03</span>
+          </div>
+          <h3 class="h3">Mekanikal dan proteksi</h3>
+          <p class="p">Precision cooling system, fire alarm system, dan fire suppression system untuk ruang peralatan dan panel.</p>
+          <a class="xgo" href="#precision-ac">Lihat Cooling &amp; Fire →</a>
         </div>
-        <div class="xcard rv" style="--i:3">
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="5" y="4" width="22" height="7" rx="1.5"/><rect x="5" y="13" width="22" height="7" rx="1.5"/><rect x="5" y="22" width="22" height="7" rx="1.5"/><path d="M9 7.5h2M9 16.5h2M9 25.5h2" stroke-linecap="round"/></svg>
-          <h3 class="h3">Teknologi informasi</h3><p class="p">Jaringan, structured cabling, keamanan fisik, dan integrasi monitoring melalui DCIM.</p>
+        <div class="xcard" tabindex="0">
+          <div class="xhead">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="5" y="4" width="22" height="7" rx="1.5"/><rect x="5" y="13" width="22" height="7" rx="1.5"/><rect x="5" y="22" width="22" height="7" rx="1.5"/><path d="M9 7.5h2M9 16.5h2M9 25.5h2" stroke-linecap="round"/></svg>
+            <span class="xnum">04</span>
+          </div>
+          <h3 class="h3">Teknologi informasi</h3>
+          <p class="p">Jaringan, structured cabling, keamanan fisik, dan integrasi monitoring melalui DCIM.</p>
+          <a class="xgo" href="#monitoring">Lihat Monitoring DCIM →</a>
         </div>
       </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>05</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 06 PRODUK DIVIDER -->
-  <section class="page dark" id="produk" data-title="Produk Kami" data-group="Produk Kami">
-    <div class="in">
-      <p class="eyebrow">Katalog</p>
+  <!-- 06 PRODUK KAMI (IKHTISAR) -->
+  <article class="sheet dark" id="produk" data-title="Produk Kami" data-group="Produk Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo.webp" alt="" width="26" height="27">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Produk Kami</span>
+      </div>
+      <p class="eyebrow">Katalog perangkat</p>
       <h2 class="h2">Produk Kami</h2>
-      <div class="lineup rv" style="--i:0"><img src="img/lineup.webp" alt="Jajaran unit precision cooling, chiller, UPS, dan generator aerosol" loading="lazy" width="1600" height="735"></div>
-      <ol class="plist rv" style="--i:1">
-        <li><a href="#precision-ac">Precision Air Conditioning System</a></li>
-        <li><a href="#chiller">Chiller dan CDU</a></li>
-        <li><a href="#fire-suppression">Fire Suppression System</a></li>
-        <li><a href="#fire-alarm">Fire Alarm System</a></li>
-        <li><a href="#ups-baterai">UPS dan Baterai</a></li>
-        <li><a href="#proteksi-petir">Proteksi Petir</a></li>
-        <li><a href="#monitoring">Monitoring Data Center</a></li>
+      <div class="lineup" data-zoom data-caption="Jajaran Produk Infrastruktur PT Matur Nuwun Nusantara">
+        <img src="img/lineup.webp" alt="Jajaran unit precision cooling, chiller, UPS, dan generator aerosol" loading="lazy" width="1600" height="735">
+      </div>
+      <ol class="pidx">
+        <li><a href="#precision-ac"><span class="n">01</span>Precision Air Conditioning System<span class="arr">↓</span></a></li>
+        <li><a href="#chiller"><span class="n">02</span>Chiller &amp; CDU<span class="arr">↓</span></a></li>
+        <li><a href="#fire-suppression"><span class="n">03</span>Fire Suppression System<span class="arr">↓</span></a></li>
+        <li><a href="#fire-alarm"><span class="n">04</span>Fire Alarm System<span class="arr">↓</span></a></li>
+        <li><a href="#ups-baterai"><span class="n">05</span>UPS dan Baterai<span class="arr">↓</span></a></li>
+        <li><a href="#proteksi-petir"><span class="n">06</span>Proteksi Petir<span class="arr">↓</span></a></li>
+        <li><a href="#monitoring"><span class="n">07</span>Monitoring Data Center (DCIM)<span class="arr">↓</span></a></li>
       </ol>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>06</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 07 PRECISION AC -->
-  <section class="page" id="precision-ac" data-title="Precision Air Conditioning" data-group="Produk Kami">
-    <div class="in">
-      <p class="eyebrow">Produk · Pendinginan</p>
+  <!-- 07 PRECISION AIR CONDITIONING -->
+  <article class="sheet" id="precision-ac" data-title="Precision Air Conditioning" data-group="Produk Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Produk · Pendinginan</span>
+      </div>
+      <p class="eyebrow">Pendinginan ruang server</p>
       <h2 class="h2">Precision Air Conditioning System</h2>
-      <div class="cards">
-        <article class="card rv" style="--i:0">
-          <div class="pic" data-zoom><img src="img/montair-dx.webp" alt="Unit CRAC Montair air-cooled direct expansion" loading="lazy" width="362" height="435"></div>
+      <div class="pstack">
+        <div class="pcard">
+          <div class="pic" data-zoom data-caption="Montair · Air-Cooled Direct Expansion Unit (CRAC)">
+            <img src="img/montair-dx.webp" alt="Unit CRAC Montair air-cooled direct expansion" loading="lazy" width="362" height="435">
+            <span class="zbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span>
+          </div>
           <div class="body">
             <img class="brandlogo" src="img/logo-montair.webp" alt="Montair" loading="lazy" width="500" height="157">
-            <p class="model">Air-cooled direct expansion</p>
-            <p class="p">Unit CRAC yang menjaga suhu dan kelembapan ruang server tetap stabil.</p>
+            <p class="model">Air-Cooled Direct Expansion Unit</p>
+            <p class="p">Unit CRAC menjaga suhu di ruang server tetap stabil untuk mendukung operasional perangkat kritis.</p>
           </div>
-        </article>
-        <article class="card rv" style="--i:1">
-          <div class="pic" data-zoom><img src="img/multidenco.webp" alt="Unit precision cooling FläktGroup Multi-DENCO" loading="lazy" width="425" height="368"></div>
+        </div>
+
+        <div class="pcard">
+          <div class="pic" data-zoom data-caption="FläktGroup · Multi-DENCO Precision Cooling">
+            <img src="img/multidenco.webp" alt="Unit precision cooling FläktGroup Multi-DENCO" loading="lazy" width="425" height="368">
+            <span class="zbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span>
+          </div>
           <div class="body">
             <img class="brandlogo" src="img/logo-flakt.webp" alt="FläktGroup" loading="lazy" width="500" height="100">
-            <p class="model">Multi-DENCO</p>
-            <p class="p">Precision cooling dengan dua sirkuit pendingin. Dapat terhubung ke Building Management System (BMS).</p>
+            <p class="model">MULTI-DENCO</p>
+            <p class="p">Sistem precision cooling dengan dua sirkuit pendingin. Dapat terhubung ke Building Management System (BMS).</p>
+            <div class="specs"><span class="spec">Dua sirkuit pendingin</span><span class="spec">Terhubung ke BMS</span></div>
           </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 08 CHILLER -->
-  <section class="page" id="chiller" data-title="Chiller dan CDU" data-group="Produk Kami">
-    <div class="in">
-      <p class="eyebrow">Chiller Montair</p>
-      <h2 class="h2">Chiller</h2>
-      <div class="cards">
-        <article class="card stack rv" style="--i:0">
-          <div class="pic" data-zoom><img src="img/chiller.webp" alt="Chiller Montair seri CREI-E dan LRE-Logica" loading="lazy" width="1200" height="612"></div>
-          <div class="body"><p class="model">CREI-E</p><p class="p">Seri 1025–1045 untuk pusat data kecil dan menengah.</p></div>
-        </article>
-        <div class="duo rv" style="--i:1">
-          <div class="stat"><b>863<small>kW</small></b><p class="p">Kapasitas pendinginan maksimum seri LRE-Logica.</p></div>
-          <article class="card">
-            <div class="pic" data-zoom><img src="img/cdu.webp" alt="Coolant Distribution Unit Montair" loading="lazy" width="490" height="900"></div>
-            <div class="body"><p class="model">CDU</p><p class="p">Menyalurkan coolant ke sistem komputasi berkepadatan tinggi.</p></div>
-          </article>
         </div>
       </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>07</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 09 FIRE SUPPRESSION -->
-  <section class="page" id="fire-suppression" data-title="Fire Suppression System" data-group="Produk Kami">
-    <div class="in">
-      <p class="eyebrow">Produk · Proteksi kebakaran</p>
-      <h2 class="h2">Fire Suppression System</h2>
-      <div class="cards">
-        <article class="card inv rv" style="--i:0">
-          <div class="pic" data-zoom><img src="img/firepro-gen.webp" alt="Generator aerosol FirePro" loading="lazy" width="900" height="809"></div>
-          <div class="body">
-            <img class="brandlogo" src="img/logo-firepro.webp" alt="FirePro" loading="lazy" width="500" height="118">
-            <p class="model">Generator aerosol</p>
-            <p class="p">Melindungi ruang peralatan dan panel listrik tanpa merusak perangkat.</p>
-          </div>
-        </article>
-        <article class="card rv" style="--i:1">
-          <div class="pic" data-zoom><img src="img/jactone-ext.webp" alt="Alat pemadam api aerosol portabel JacTone" loading="lazy" width="292" height="486"></div>
-          <div class="body">
-            <img class="brandlogo" style="height:clamp(28px,8.5cqi,42px);max-width:85%" src="img/logo-jactone.webp" alt="JacTone" loading="lazy" width="500" height="222">
-            <p class="model">Pemadam portabel</p>
-            <p class="p">Alat pemadam api aerosol yang ringkas untuk penanganan awal.</p>
-          </div>
-        </article>
+  <!-- 08 CHILLER & CDU -->
+  <article class="sheet" id="chiller" data-title="Chiller & CDU" data-group="Produk Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Produk · Chiller Montair</span>
       </div>
-    </div>
-  </section>
+      <p class="eyebrow">Chiller Montair &amp; Liquid Cooling</p>
+      <h2 class="h2">Chiller &amp; CDU</h2>
 
-  <!-- 10 FIRE ALARM -->
-  <section class="page" id="fire-alarm" data-title="Fire Alarm System" data-group="Produk Kami">
-    <div class="in">
-      <p class="eyebrow">Produk · Deteksi</p>
+      <div class="seg" role="tablist" aria-label="Sorot seri chiller" id="chSeg">
+        <button class="sbtn active" type="button" data-ch="all">Semua Seri</button>
+        <button class="sbtn" type="button" data-ch="crei">CREI-E (1025–1045)</button>
+        <button class="sbtn" type="button" data-ch="lre">LRE-Logica (863 kW)</button>
+        <button class="sbtn" type="button" data-ch="cdu">CDU (High-Density)</button>
+      </div>
+
+      <div class="ch-grid">
+        <div class="ch-hero" data-ch-item="crei">
+          <div class="pic" data-zoom data-caption="Chiller Montair · Seri CREI-E & LRE-Logica">
+            <img src="img/chiller.webp" alt="Chiller Montair seri CREI-E dan LRE-Logica" loading="lazy" width="1200" height="612">
+            <span class="zbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span>
+          </div>
+          <div class="body">
+            <img class="brandlogo" src="img/logo-montair.webp" alt="Montair" loading="lazy" width="500" height="157">
+            <p class="model">CREI-E</p>
+            <p class="p">Seri 1025–1045 untuk pusat data kecil dan menengah.</p>
+          </div>
+        </div>
+
+        <div class="ch-row">
+          <div class="stat-box" data-ch-item="lre">
+            <p class="model" style="color:var(--gold)">Seri LRE-Logica</p>
+            <b>863<small>kW</small></b>
+            <p class="p">Kapasitas pendinginan maksimum seri LRE-Logica.</p>
+          </div>
+          <div class="pcard" style="grid-template-columns:44% 1fr" data-ch-item="cdu">
+            <div class="pic" style="min-height:170px" data-zoom data-caption="Coolant Distribution Unit (CDU) Montair">
+              <img src="img/cdu.webp" alt="Coolant Distribution Unit Montair" loading="lazy" width="490" height="900">
+              <span class="zbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span>
+            </div>
+            <div class="body">
+              <p class="model">CDU</p>
+              <h3 class="h3">Coolant Distribution Unit</h3>
+              <p class="p">Menyalurkan coolant ke sistem komputasi berkepadatan tinggi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>08</b></div>
+    </div>
+  </article>
+
+  <!-- 09 FIRE SUPPRESSION SYSTEM (Split-band faithful to Slide 10: FirePro on dark, JacTone original transparent on light cream!) -->
+  <article class="sheet" id="fire-suppression" data-title="Fire Suppression System" data-group="Produk Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Produk · Proteksi Kebakaran</span>
+      </div>
+      <p class="eyebrow">Pemadaman ruang peralatan &amp; panel</p>
+      <h2 class="h2">Fire Suppression System</h2>
+
+      <!-- Band 1: FirePro (Dark Navy) -->
+      <div class="split-band-top">
+        <div class="pic" data-zoom data-caption="FirePro · Generator Aerosol Pemadam Kebakaran">
+          <img src="img/firepro-gen.webp" alt="Generator aerosol FirePro" loading="lazy" width="900" height="809">
+        </div>
+        <div>
+          <img class="brandlogo" src="img/logo-firepro.webp" alt="FirePro" loading="lazy" width="500" height="118">
+          <p class="model" style="color:var(--gold);margin-top:12px">Generator Aerosol</p>
+          <p class="lead" style="margin-top:6px;color:#E2EBF3">Generator aerosol untuk melindungi ruang peralatan dan panel listrik.</p>
+        </div>
+      </div>
+
+      <!-- Band 2: JacTone (Warm Cream — 100% original transparent logo, zero white box, zero alteration!) -->
+      <div class="split-band-bot">
+        <div>
+          <img class="brandlogo tall" src="img/logo-jactone.webp" alt="JacTone" loading="lazy" width="500" height="222">
+          <p class="model" style="margin-top:12px">Pemadam Aerosol Portabel</p>
+          <p class="lead" style="margin-top:6px">Alat pemadam api aerosol portabel.</p>
+        </div>
+        <div class="pic" data-zoom data-caption="JacTone · Alat Pemadam Api Aerosol Portabel">
+          <img src="img/jactone-ext.webp" alt="Alat pemadam api aerosol portabel JacTone" loading="lazy" width="292" height="486">
+        </div>
+      </div>
+
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>09</b></div>
+    </div>
+  </article>
+
+  <!-- 10 FIRE ALARM SYSTEM -->
+  <article class="sheet" id="fire-alarm" data-title="Fire Alarm System" data-group="Produk Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Produk · Deteksi Kebakaran</span>
+      </div>
+      <p class="eyebrow">Deteksi dini &amp; addressable panel</p>
       <h2 class="h2">Fire Alarm System</h2>
-      <div class="cards">
-        <article class="card rv" style="--i:0">
-          <div class="pic" data-zoom><img src="img/telefire-panel.webp" alt="Panel fire alarm addressable Telefire ADR-7000" loading="lazy" width="798" height="717"></div>
+      <div class="pstack">
+        <div class="pcard">
+          <div class="pic" data-zoom data-caption="Telefire · Panel Fire Alarm Addressable">
+            <img src="img/telefire-panel.webp" alt="Panel fire alarm addressable Telefire ADR-7000" loading="lazy" width="798" height="717">
+            <span class="zbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span>
+          </div>
           <div class="body">
             <img class="brandlogo" src="img/logo-telefire.webp" alt="Telefire" loading="lazy" width="500" height="110">
-            <p class="model">Panel addressable</p>
-            <p class="p">GUARD-7, SAVER-7000, dan ADR-7000 untuk berbagai skala instalasi.</p>
+            <p class="model">Panel Fire Alarm Addressable</p>
+            <p class="p">GUARD-7, SAVER-7000, dan ADR-7000 adalah panel fire alarm addressable untuk berbagai skala instalasi.</p>
+            <div class="specs"><span class="spec">GUARD-7</span><span class="spec">SAVER-7000</span><span class="spec">ADR-7000</span></div>
           </div>
-        </article>
-        <article class="card rv" style="--i:1">
-          <div class="pic" data-zoom><img src="img/patol-module.webp" alt="Modul linear heat detection Patol" loading="lazy" width="900" height="643"></div>
+        </div>
+
+        <div class="pcard">
+          <div class="pic" data-zoom data-caption="Patol · Linear Heat Detection">
+            <img src="img/patol-module.webp" alt="Modul linear heat detection Patol" loading="lazy" width="900" height="643">
+            <span class="zbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span>
+          </div>
           <div class="body">
             <img class="brandlogo" src="img/logo-patol.webp" alt="Patol Fire Detection Solutions" loading="lazy" width="251" height="100">
-            <p class="model">Linear heat detection</p>
-            <p class="p">Kabel deteksi panas untuk area berisiko seperti konveyor. Sinyal alarm diteruskan ke sistem fire alarm gedung.</p>
+            <p class="model">Linear Heat Detection</p>
+            <p class="p">Kabel deteksi panas dan modul pemantau digunakan di area berisiko, seperti konveyor. Sinyal alarm dapat diteruskan ke sistem fire alarm gedung.</p>
           </div>
-        </article>
+        </div>
       </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>10</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 11 UPS -->
-  <section class="page" id="ups-baterai" data-title="UPS dan Baterai" data-group="Produk Kami">
-    <div class="in">
-      <p class="eyebrow">Produk · Daya cadangan</p>
+  <!-- 11 UPS DAN BATERAI -->
+  <article class="sheet" id="ups-baterai" data-title="UPS dan Baterai" data-group="Produk Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Produk · Daya Cadangan</span>
+      </div>
+      <p class="eyebrow">Kontinuitas pasokan listrik</p>
       <h2 class="h2">UPS dan Baterai</h2>
-      <div class="cards">
-        <div class="duo">
-          <article class="card rv" style="--i:0">
-            <div class="pic" data-zoom><img src="img/ups.webp" alt="Kabinet UPS tiga fasa" loading="lazy" width="623" height="900"></div>
-            <div class="body"><p class="model">UPS tiga fasa</p><p class="h3">20–500 kVA</p><p class="p">Menjaga peralatan tetap menyala saat listrik terganggu.</p></div>
-          </article>
-          <article class="card rv" style="--i:1">
-            <div class="pic" data-zoom><img src="img/battery.webp" alt="Baterai cadangan Amaron Quanta" loading="lazy" width="1000" height="581"></div>
-            <div class="body"><p class="model">Baterai cadangan</p><p class="h3">Back-up UPS</p><p class="p">Memasok daya ke peralatan melalui UPS saat pasokan listrik utama terganggu.</p></div>
-          </article>
+      <div class="duo">
+        <div class="pcard">
+          <div class="pic" data-zoom data-caption="UPS Tiga Fasa · Pilihan Kapasitas 20–500 kVA">
+            <img src="img/ups.webp" alt="Kabinet UPS tiga fasa" loading="lazy" width="623" height="900">
+            <span class="zbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span>
+          </div>
+          <div class="body">
+            <p class="model">UPS tiga fasa</p>
+            <h3 class="h3">Kapasitas 20–500 kVA</h3>
+            <p class="p">Pilihan kapasitas 20–500 kVA untuk menjaga peralatan tetap menyala saat listrik terganggu.</p>
+          </div>
+        </div>
+        <div class="pcard">
+          <div class="pic" data-zoom data-caption="Baterai Cadangan untuk UPS">
+            <img src="img/battery.webp" alt="Baterai cadangan Amaron Quanta" loading="lazy" width="1000" height="581">
+            <span class="zbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span>
+          </div>
+          <div class="body">
+            <p class="model">Baterai cadangan</p>
+            <h3 class="h3">Dukungan Daya UPS</h3>
+            <p class="p">Baterai memasok daya ke peralatan melalui UPS saat pasokan listrik utama terganggu.</p>
+          </div>
         </div>
       </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>11</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 12 PETIR -->
-  <section class="page dark" id="proteksi-petir" data-title="Proteksi Petir" data-group="Produk Kami">
-    <div class="in">
-      <p class="eyebrow">Produk · Proteksi</p>
+  <!-- 12 PROTEKSI PETIR -->
+  <article class="sheet dark" id="proteksi-petir" data-title="Proteksi Petir" data-group="Produk Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo.webp" alt="" width="26" height="27">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Produk · Proteksi Petir</span>
+      </div>
+      <p class="eyebrow">Perlindungan 3 lapis · Ketuk tiap tahap</p>
       <h2 class="h2">Proteksi Petir</h2>
-      <div class="ese">
-        <div class="pic rv" style="--i:0" data-zoom><img src="img/ese.webp" alt="ESE air terminal France Paratonnerres" loading="lazy" width="765" height="900"></div>
-        <div class="plist2">
-          <div class="rv" style="--i:1"><p class="eyebrow">Proteksi eksternal</p><h3 class="h3">ESE Air Terminal</h3><p class="p">Menangkap sambaran petir sebagai bagian dari sistem proteksi eksternal.</p></div>
-          <div class="rv" style="--i:2"><p class="eyebrow">Proteksi instalasi</p><h3 class="h3">Surge Protection Device</h3><p class="p">SPD membatasi lonjakan tegangan pada instalasi listrik.</p></div>
-          <div class="rv" style="--i:3"><p class="eyebrow">Pembumian</p><h3 class="h3">Grounding</h3><p class="p">Menyalurkan arus petir ke tanah dengan aman.</p></div>
+      <div class="ese-grid">
+        <div class="ese-pic" data-zoom data-caption="ESE Air Terminal · Sistem Proteksi Petir Eksternal">
+          <img src="img/ese.webp" alt="ESE air terminal France Paratonnerres" loading="lazy" width="765" height="900">
+        </div>
+        <div class="layers" id="petirLayers">
+          <button class="layer active" type="button">
+            <p class="eyebrow">01 · Proteksi eksternal</p>
+            <h3 class="h3">ESE Air Terminal</h3>
+            <p class="p">Menangkap sambaran petir sebagai bagian dari sistem proteksi petir eksternal.</p>
+          </button>
+          <button class="layer" type="button">
+            <p class="eyebrow">02 · Proteksi instalasi</p>
+            <h3 class="h3">Surge Protection Device (SPD)</h3>
+            <p class="p">SPD membatasi lonjakan tegangan pada instalasi listrik.</p>
+          </button>
+          <button class="layer" type="button">
+            <p class="eyebrow">03 · Pembumian</p>
+            <h3 class="h3">Grounding</h3>
+            <p class="p">Grounding menyalurkan arus petir ke tanah.</p>
+          </button>
         </div>
       </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>12</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 13 DCIM -->
-  <section class="page" id="monitoring" data-title="Monitoring Data Center" data-group="Produk Kami">
-    <div class="in">
-      <p class="eyebrow">Produk · DCIM</p>
+  <!-- 13 MONITORING DATA CENTER (DCIM INTERACTIVE) -->
+  <article class="sheet" id="monitoring" data-title="Monitoring Data Center" data-group="Produk Kami" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Produk · DCIM</span>
+      </div>
+      <p class="eyebrow">Skema interaktif · Ketuk subsistem untuk melacak jalur</p>
       <h2 class="h2">Monitoring Data Center</h2>
       <p class="lead">DCIM memantau sistem daya, kondisi ruang, keamanan, dan perangkat TI dari satu tempat.</p>
-      <div class="dcim rv" style="--i:0" role="img" aria-label="Skema: UPS dan generator, sensor lingkungan, serta keamanan dan TI terhubung ke DCIM">
-        <svg viewBox="0 0 340 170" fill="none">
-          <g font-family="Archivo, sans-serif" font-size="11.5" fill="#E3EAF1" font-weight="600">
-            <rect x="2" y="14" width="118" height="30" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.18)"/><text x="61" y="33" text-anchor="middle">UPS &amp; generator</text>
-            <rect x="2" y="70" width="118" height="30" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.18)"/><text x="61" y="89" text-anchor="middle">Sensor lingkungan</text>
-            <rect x="2" y="126" width="118" height="30" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.18)"/><text x="61" y="145" text-anchor="middle">Keamanan &amp; TI</text>
+
+      <div class="dcim-box">
+        <svg class="dcim-svg" viewBox="0 0 420 190" fill="none" role="img" aria-label="Skema interaktif monitoring DCIM">
+          <path class="dcim-path active" data-dp="daya" d="M164 35 H215 Q230 35 230 50 V80 Q230 95 245 95 H295"/>
+          <path class="dcim-path active" data-dp="lingkungan" d="M164 95 H295"/>
+          <path class="dcim-path active" data-dp="keamanan" d="M164 155 H215 Q230 155 230 140 V110 Q230 95 245 95 H295"/>
+
+          <g class="dcim-node active" data-dn="daya" tabindex="0" role="button" aria-label="Sorot jalur UPS dan generator">
+            <rect x="6" y="16" width="158" height="38" rx="9" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/>
+            <text x="85" y="39" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">UPS dan generator</text>
           </g>
-          <g stroke="#F2B347" stroke-width="2">
-            <path class="flow" d="M120 29 H170 Q186 29 186 45 V70 Q186 85 202 85 H222"/>
-            <path class="flow" d="M120 85 H222"/>
-            <path class="flow" d="M120 141 H170 Q186 141 186 125 V100 Q186 85 202 85 H222"/>
+          <g class="dcim-node active" data-dn="lingkungan" tabindex="0" role="button" aria-label="Sorot jalur sensor lingkungan">
+            <rect x="6" y="76" width="158" height="38" rx="9" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/>
+            <text x="85" y="99" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Sensor lingkungan</text>
           </g>
-          <circle class="pulse" cx="276" cy="85" r="42" fill="#F2B347" opacity=".4"/>
-          <circle cx="276" cy="85" r="44" fill="#16395A" stroke="#F2B347" stroke-width="2"/>
-          <text x="276" y="88" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="900" font-size="22" fill="#fff" letter-spacing="1">DCIM</text>
-          <text x="276" y="104" text-anchor="middle" font-family="Archivo, sans-serif" font-size="8.5" fill="#A9B8C7" letter-spacing=".5">PEMANTAUAN</text>
+          <g class="dcim-node active" data-dn="keamanan" tabindex="0" role="button" aria-label="Sorot jalur keamanan dan TI">
+            <rect x="6" y="136" width="158" height="38" rx="9" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/>
+            <text x="85" y="159" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Keamanan dan TI</text>
+          </g>
+
+          <g class="dcim-node" data-dn="all" tabindex="0" role="button" aria-label="Tampilkan seluruh jalur DCIM">
+            <circle class="dcim-pulse" cx="345" cy="95" r="40" fill="#F2B347" opacity=".38"/>
+            <circle cx="345" cy="95" r="48" fill="#163858" stroke="#F2B347" stroke-width="2.4"/>
+            <text x="345" y="96" text-anchor="middle" fill="#fff" font-family="Archivo, sans-serif" font-weight="900" font-size="24" letter-spacing="1">DCIM</text>
+            <text x="345" y="113" text-anchor="middle" fill="#F2B347" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5" font-weight="700" letter-spacing=".8">PEMANTAUAN</text>
+          </g>
         </svg>
       </div>
-      <div class="tri">
-        <div class="rv" style="--i:1"><h3 class="h3">Daya</h3><p class="p">UPS, baterai, panel, dan generator.</p></div>
-        <div class="rv" style="--i:2"><h3 class="h3">Lingkungan</h3><p class="p">Suhu, kelembapan, dan kebocoran.</p></div>
-        <div class="rv" style="--i:3"><h3 class="h3">Keamanan &amp; TI</h3><p class="p">Alarm, kontrol akses, dan perangkat jaringan.</p></div>
-      </div>
-    </div>
-  </section>
 
-  <!-- 14 PENGALAMAN DIVIDER -->
-  <section class="page" id="pengalaman" data-title="Pengalaman" data-group="Pengalaman">
-    <div class="in">
-      <p class="eyebrow">Proyek dan referensi pekerjaan</p>
-      <h2 class="h2">Pengalaman</h2>
-      <p class="lead">Instalasi pendinginan dan proteksi kebakaran di ruang jaringan, ruang trafo dan generator, ruang arsip, hingga gudang.</p>
-      <div class="exp-hero rv" style="--i:0">
-        <div class="ph" data-zoom style="border-radius:0"><img src="img/exp-office.webp" alt="Area kerja dengan instalasi proteksi kebakaran di plafon" loading="lazy" width="1400" height="1040"></div>
-        <div class="ph" data-zoom style="border-radius:0"><img src="img/exp-cable.webp" alt="Koridor ruang panel dengan kabel daya di tray atas" loading="lazy" width="560" height="568"></div>
+      <div class="tri" id="dcimTri">
+        <button type="button" class="active" data-dn="daya"><h3 class="h3">Daya</h3><p class="p" style="margin-top:4px">UPS, baterai, panel, dan generator.</p></button>
+        <button type="button" class="active" data-dn="lingkungan"><h3 class="h3">Lingkungan</h3><p class="p" style="margin-top:4px">Suhu, kelembapan, dan kebocoran.</p></button>
+        <button type="button" class="active" data-dn="keamanan"><h3 class="h3">Keamanan &amp; TI</h3><p class="p" style="margin-top:4px">Alarm, kontrol akses, dan perangkat jaringan.</p></button>
       </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>13</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 15 PROYEK PENDINGINAN -->
-  <section class="page" id="proyek-pendinginan" data-title="Proyek Pendinginan Perangkat" data-group="Pengalaman">
-    <div class="in">
-      <p class="eyebrow">Proyek</p>
-      <h2 class="h2">Pendinginan Perangkat</h2>
-      <div class="gal">
-        <div class="ph big rv" style="--i:0" data-zoom><img src="img/cool-main.webp" alt="Tiga unit precision cooling Montair terpasang berdampingan" loading="lazy" width="1400" height="930"></div>
-        <p class="gal-note rv" style="--i:1">Ruang jaringan telekomunikasi</p>
-        <div class="two rv" style="--i:2">
-          <div class="ph sm" data-zoom><img src="img/cool-3.webp" alt="Unit precision cooling di ruang jaringan telekomunikasi" loading="lazy" width="1040" height="780"></div>
-          <div class="ph sm" data-zoom><img src="img/cool-2.webp" alt="Detail unit precision cooling terpasang" loading="lazy" width="700" height="298"></div>
+  <!-- 14 PENGALAMAN PROYEK -->
+  <article class="sheet" id="pengalaman" data-title="Pengalaman Proyek" data-group="Pengalaman" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Pengalaman</span>
+      </div>
+      <p class="eyebrow">Dokumentasi lapangan · Ketuk foto untuk perbesar</p>
+      <h2 class="h2">Pengalaman Proyek</h2>
+
+      <div class="seg" role="tablist" aria-label="Pilih kategori proyek" id="projSeg">
+        <button class="sbtn active" type="button" data-p="all">Semua Proyek</button>
+        <button class="sbtn" type="button" data-p="cool">Pendinginan Perangkat</button>
+        <button class="sbtn" type="button" data-p="fire">Proteksi Kebakaran</button>
+      </div>
+
+      <div class="pgal" id="pgal">
+        <div class="ph wide" data-p="cool" data-zoom data-caption="Proyek Pendinginan Perangkat · Ruang Jaringan Telekomunikasi">
+          <img src="img/cool-main.webp" alt="Tiga unit precision cooling Montair terpasang berdampingan di ruang jaringan telekomunikasi" loading="lazy" width="1400" height="930">
+          <div class="cap"><span>Ruang Jaringan Telekomunikasi</span><b>Pendinginan</b></div>
+        </div>
+        <div class="pgal-2">
+          <div class="ph sm" data-p="cool" data-zoom data-caption="Proyek Pendinginan Perangkat · Instalasi Unit Precision Cooling">
+            <img src="img/cool-3.webp" alt="Unit precision cooling di ruang jaringan telekomunikasi" loading="lazy" width="1040" height="780">
+            <div class="cap"><span>Ruang Jaringan Telekomunikasi</span><b>Pendinginan</b></div>
+          </div>
+          <div class="ph sm" data-p="fire" data-zoom data-caption="Proyek Proteksi Kebakaran · Ruang Trafo dan Generator">
+            <img src="img/fire-main.webp" alt="Generator aerosol terpasang di plafon ruang trafo dan generator" loading="lazy" width="1600" height="785">
+            <div class="cap"><span>Ruang Trafo dan Generator</span><b>Kebakaran</b></div>
+          </div>
+          <div class="ph sm" data-p="fire" data-zoom data-caption="Proyek Proteksi Kebakaran · Ruang Arsip">
+            <img src="img/fire-archive.webp" alt="Ruang arsip dengan rak tinggi dan sistem proteksi kebakaran" loading="lazy" width="1200" height="675">
+            <div class="cap"><span>Ruang Arsip</span><b>Kebakaran</b></div>
+          </div>
+          <div class="ph sm" data-p="fire" data-zoom data-caption="Proyek Proteksi Kebakaran · Gudang Suku Cadang">
+            <img src="img/fire-parts.webp" alt="Gudang suku cadang dengan proteksi kebakaran di plafon" loading="lazy" width="1200" height="576">
+            <div class="cap"><span>Gudang Suku Cadang</span><b>Kebakaran</b></div>
+          </div>
         </div>
       </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>14</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 16 PROYEK KEBAKARAN -->
-  <section class="page dark" id="proyek-kebakaran" data-title="Proyek Proteksi Kebakaran" data-group="Pengalaman">
-    <div class="in">
-      <p class="eyebrow">Proyek</p>
-      <h2 class="h2">Proteksi Kebakaran</h2>
-      <div class="gal">
-        <div class="ph wide rv" style="--i:0" data-zoom><img src="img/fire-main.webp" alt="Generator aerosol terpasang di plafon ruang trafo dan generator" loading="lazy" width="1600" height="785"><span class="tag">Ruang trafo dan generator</span></div>
-        <div class="two rv" style="--i:1">
-          <div class="ph sm" data-zoom><img src="img/fire-archive.webp" alt="Ruang arsip dengan rak tinggi dan proteksi kebakaran" loading="lazy" width="1200" height="675"><span class="tag">Ruang arsip</span></div>
-          <div class="ph sm" data-zoom><img src="img/fire-parts.webp" alt="Gudang suku cadang dengan proteksi kebakaran di plafon" loading="lazy" width="1200" height="576"><span class="tag">Gudang suku cadang</span></div>
+  <!-- 15 REFERENSI PEKERJAAN -->
+  <article class="sheet" id="referensi" data-title="Referensi Pekerjaan" data-group="Pengalaman" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo-lightbg.webp" alt="" width="26" height="26">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Pengalaman · Klien</span>
+      </div>
+      <p class="eyebrow">Dipercaya lintas industri · Ketuk gambar untuk memperbesar</p>
+      <h2 class="h2">Referensi Pekerjaan</h2>
+
+      <div class="seg" role="tablist" aria-label="Halaman referensi pekerjaan" id="refSeg">
+        <button class="sbtn active" type="button" data-r="1">Halaman 1</button>
+        <button class="sbtn" type="button" data-r="2">Halaman 2</button>
+        <button class="sbtn" type="button" data-r="3">Halaman 3</button>
+        <button class="sbtn" type="button" data-r="all">Semua (3)</button>
+      </div>
+
+      <div class="refwrap" id="refWrap">
+        <div class="refbox" data-r="1" data-zoom data-light data-caption="Referensi Pekerjaan (1 dari 3)">
+          <img src="img/ref-1.webp" alt="Logo klien bagian 1: perbankan, asuransi, dan korporasi seperti Mandiri, BNI, BCA Syariah, Danamon, Standard Chartered, Hitachi, Nippon Steel, Nokia" loading="lazy" width="1535" height="1800">
+          <span class="refpill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>Perbesar</span>
+        </div>
+        <div class="refbox hidden" data-r="2" data-zoom data-light data-caption="Referensi Pekerjaan (2 dari 3)">
+          <img src="img/ref-2.webp" alt="Logo klien bagian 2: industri, energi, dan instansi pemerintah seperti Pertamina, PLN, PGN, Bridgestone, Bandara Soekarno-Hatta, BMKG, Telkom Indonesia" loading="lazy" width="1625" height="1800">
+          <span class="refpill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>Perbesar</span>
+        </div>
+        <div class="refbox hidden" data-r="3" data-zoom data-light data-caption="Referensi Pekerjaan (3 dari 3)">
+          <img src="img/ref-3.webp" alt="Logo klien bagian 3: keuangan, pendidikan, dan telekomunikasi seperti Bank BJB, DBS, Commonwealth Bank, Telkomsat, XL Axiata, JNE" loading="lazy" width="1800" height="1386">
+          <span class="refpill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>Perbesar</span>
         </div>
       </div>
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>15</b></div>
     </div>
-  </section>
+  </article>
 
-  <!-- 17-19 REFERENSI -->
-  <section class="page" id="referensi-1" data-title="Referensi Pekerjaan (1/3)" data-group="Pengalaman">
-    <div class="in">
-      <p class="eyebrow">Dipercaya oleh · 1 dari 3</p>
-      <h2 class="h2">Referensi Pekerjaan</h2>
-      <div class="refbox rv" style="--i:0" data-zoom data-light><img src="img/ref-1.webp" alt="Logo klien: perbankan, asuransi, dan korporasi seperti BCA Syariah, Mandiri, BNI, Standard Chartered, Hitachi, Nippon Steel, dan Nokia" loading="lazy" width="1535" height="1800"><span class="zoomhint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>Perbesar</span></div>
-    </div>
-  </section>
-  <section class="page" id="referensi-2" data-title="Referensi Pekerjaan (2/3)" data-group="Pengalaman">
-    <div class="in">
-      <p class="eyebrow">Dipercaya oleh · 2 dari 3</p>
-      <h2 class="h2">Referensi Pekerjaan</h2>
-      <div class="refbox rv" style="--i:0" data-zoom data-light><img src="img/ref-2.webp" alt="Logo klien: industri, energi, dan instansi pemerintah seperti Pertamina, PLN, Bridgestone, Bandara Soekarno-Hatta, BMKG, dan Telkom Indonesia" loading="lazy" width="1625" height="1800"><span class="zoomhint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>Perbesar</span></div>
-    </div>
-  </section>
-  <section class="page" id="referensi-3" data-title="Referensi Pekerjaan (3/3)" data-group="Pengalaman">
-    <div class="in">
-      <p class="eyebrow">Dipercaya oleh · 3 dari 3</p>
-      <h2 class="h2">Referensi Pekerjaan</h2>
-      <div class="refbox rv" style="--i:0" data-zoom data-light><img src="img/ref-3.webp" alt="Logo klien: keuangan, pendidikan, dan telekomunikasi seperti Bank BJB, DBS, Commonwealth Bank, Telkomsat, XL Axiata, dan JNE" loading="lazy" width="1800" height="1386"><span class="zoomhint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>Perbesar</span></div>
-    </div>
-  </section>
-
-  <!-- 20 KONTAK -->
-  <section class="page dark" id="kontak" data-title="Hubungi Kami" data-group="Kontak">
-    <div class="in">
+  <!-- 16 HUBUNGI KAMI (BACK COVER) -->
+  <article class="sheet dark" id="kontak" data-title="Hubungi Kami" data-group="Kontak" data-rv>
+    <div class="sheet-in">
+      <div class="sh-top">
+        <span class="sh-brand"><img src="img/logo.webp" alt="" width="26" height="27">PT Matur Nuwun Nusantara</span>
+        <span class="sh-chap">Kontak</span>
+      </div>
       <p class="eyebrow">Mari diskusikan kebutuhan fasilitas Anda</p>
       <h2 class="h2">Hubungi Kami</h2>
-      <div class="clist">
-        <div class="crow rv" style="--i:0"><p class="eyebrow">Kantor Legalitas</p><div class="v">Jl. Ciputat Raya No. 30<br>Jakarta Selatan 12240<br><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Ciputat+Raya+No.+30+Jakarta+Selatan+12240" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Buka di Maps</a></div></div>
-        <div class="crow rv" style="--i:1"><p class="eyebrow">Kantor Operasional</p><div class="v">Jl. Tebet Dalam IV D No. 24<br>Jakarta Selatan 12810<br><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Tebet+Dalam+IV+D+No.+24+Jakarta+Selatan+12810" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Buka di Maps</a></div></div>
-        <div class="crow rv" style="--i:2"><p class="eyebrow">Telepon</p><div class="v tels"><a href="tel:+622183702969">021 8370 2969</a><a href="tel:+622183706316">021 8370 6316</a><a href="tel:+62218300811">021 830 0811</a><a href="tel:+62218300812">021 830 0812</a><a href="tel:+628211019783">0821 1019 783</a></div></div>
-        <div class="crow rv" style="--i:3"><p class="eyebrow">Surel</p><div class="v"><a href="mailto:marketing@maturnuwun.co.id">marketing@maturnuwun.co.id</a></div></div>
-        <div class="crow rv" style="--i:4"><p class="eyebrow">Situs</p><div class="v"><a href="https://www.maturnuwun.co.id" target="_blank" rel="noopener">www.maturnuwun.co.id</a></div></div>
-      </div>
-      <div class="c-act rv" style="--i:5">
-        <a class="btn btn-wa" data-wa href="https://wa.me/628211019783"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Chat WhatsApp</a>
-        <button class="btn btn-ghost" id="btnVcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Simpan kontak</button>
-      </div>
-      <img class="c-art rv" style="--i:6" src="img/firepro-range.webp" alt="Rangkaian generator aerosol FirePro" loading="lazy" width="746" height="358">
-    </div>
-  </section>
-</main>
 
-<nav class="ctl" aria-label="Navigasi halaman">
-  <button class="ibtn" id="prev" aria-label="Halaman sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button>
-  <div class="mid"><span class="ttl" id="ttl">Sampul</span><div class="prog"><i id="prog"></i></div></div>
-  <a class="wa-pill" data-wa href="https://wa.me/628211019783" target="_blank" rel="noopener" aria-label="Chat via WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg><span>Chat</span></a>
-  <button class="ibtn" id="next" aria-label="Halaman berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
-</nav>
+      <div class="clist">
+        <div class="crow">
+          <span class="eyebrow">Kantor Legalitas</span>
+          <div class="v">Jl. Ciputat Raya No. 30<br>Jakarta Selatan 12240, Indonesia<br>
+            <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Ciputat+Raya+No.+30+Jakarta+Selatan+12240" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Buka di Maps</a>
+          </div>
+        </div>
+        <div class="crow">
+          <span class="eyebrow">Kantor Operasional</span>
+          <div class="v">Jl. Tebet Dalam IV D No. 24<br>Jakarta Selatan 12810, Indonesia<br>
+            <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Tebet+Dalam+IV+D+No.+24+Jakarta+Selatan+12810" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Buka di Maps</a>
+          </div>
+        </div>
+        <div class="crow">
+          <span class="eyebrow">Telepon</span>
+          <div class="v tels">
+            <a href="tel:+622183702969">021 8370 2969</a>
+            <a href="tel:+622183706316">021 8370 6316</a>
+            <a href="tel:+62218300811">021 830 0811</a>
+            <a href="tel:+62218300812">021 830 0812</a>
+            <a href="tel:+628211019783">0821 1019 783</a>
+          </div>
+        </div>
+        <div class="crow">
+          <span class="eyebrow">Surel</span>
+          <div class="v"><a href="mailto:marketing@maturnuwun.co.id">marketing@maturnuwun.co.id</a></div>
+        </div>
+        <div class="crow">
+          <span class="eyebrow">Situs</span>
+          <div class="v"><a href="https://www.maturnuwun.co.id" target="_blank" rel="noopener">www.maturnuwun.co.id</a></div>
+        </div>
+      </div>
+
+      <div class="c-act">
+        <a class="btn btn-wa" href="https://wa.me/628211019783?text=Halo%20PT%20Matur%20Nuwun%20Nusantara%2C%20saya%20telah%20membaca%20company%20profile%20digital%20Anda%20dan%20ingin%20berkonsultasi." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Chat WhatsApp
+        </a>
+        <button class="btn btn-gold" id="btnVcf" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Simpan Kontak (.vcf)
+        </button>
+        <button class="btn btn-ghost" id="btnShare2" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Bagikan Profil
+        </button>
+      </div>
+
+      <img class="c-art" src="img/firepro-range.webp" alt="Rangkaian generator aerosol FirePro" loading="lazy" width="746" height="358">
+      <div class="folio"><span>PT Matur Nuwun Nusantara</span><b>16</b></div>
+    </div>
+  </article>
+</main>
 
 <div class="scrim" id="scrim"></div>
 
-<aside class="drawer" id="drawer" aria-label="Daftar isi" aria-hidden="true">
-  <header><b>Daftar Isi</b><button class="ibtn" data-close aria-label="Tutup daftar isi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+<!-- DRAWER DAFTAR ISI -->
+<aside class="drawer" id="drawer" aria-label="Daftar Isi Company Profile" aria-hidden="true">
+  <header>
+    <b>Daftar Isi</b>
+    <button type="button" data-close aria-label="Tutup Daftar Isi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="20" height="20"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </header>
   <nav id="drawerNav"></nav>
 </aside>
 
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetT" aria-hidden="true">
+<!-- SHARE MODAL -->
+<div class="sh-modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shTitle" aria-hidden="true">
   <div class="grab"></div>
-  <h2 id="sheetT">Bagikan profil</h2>
-  <p>Kirim profil lengkap, atau langsung ke halaman yang sedang dibuka.</p>
-  <a class="opt" id="shWaAll" target="_blank" rel="noopener"><span class="ic g"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg></span><span>Kirim via WhatsApp<small>Profil lengkap, mulai dari sampul</small></span></a>
-  <a class="opt" id="shWaPage" target="_blank" rel="noopener"><span class="ic g"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg></span><span>Kirim halaman ini<small id="shPageName">Sampul</small></span></a>
-  <button class="opt" id="shCopy"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span>Salin tautan<small>Untuk email, Telegram, atau media sosial</small></span></button>
-  <button class="opt" id="shNative" hidden><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg></span><span>Aplikasi lain<small>Menu berbagi perangkat</small></span></button>
+  <h2 id="shTitle">Bagikan Company Profile</h2>
+  <p>Kirim langsung lewat WhatsApp — lengkap dengan pratinjau sampul.</p>
+  <a class="opt" id="shWaAll" target="_blank" rel="noopener">
+    <span class="ic g"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg></span>
+    <span>Kirim via WhatsApp<small>Profil lengkap mulai dari sampul</small></span>
+  </a>
+  <a class="opt" id="shWaHere" target="_blank" rel="noopener">
+    <span class="ic g"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg></span>
+    <span>Kirim bagian yang sedang dibuka<small id="shHereLbl">Sampul</small></span>
+  </a>
+  <button class="opt" id="shCopy" type="button">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>
+    <span>Salin tautan<small>Untuk WhatsApp, email, atau Telegram</small></span>
+  </button>
+  <button class="opt" id="shNative" type="button" hidden>
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg></span>
+    <span>Aplikasi lainnya<small>Menu berbagi perangkat</small></span>
+  </button>
 </div>
 
+<!-- LIGHTBOX -->
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Tampilan gambar besar">
-  <div class="top"><span>Ketuk gambar untuk zoom</span><button class="ibtn" data-close aria-label="Tutup gambar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <span id="lbCap">Ketuk gambar untuk zoom</span>
+    <button class="hbtn ic-only" type="button" data-close aria-label="Tutup gambar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
   <div class="stage" id="lbStage"><img id="lbImg" alt=""></div>
 </div>
 
@@ -766,185 +1093,198 @@ a{color:inherit}
 
 <script>
 (() => {
-  const initHash = decodeURIComponent(location.hash.slice(1));
-  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-  const d = document, root = d.documentElement;
-  root.classList.add('js');
-  const deck = d.getElementById('deck');
-  const pages = [...deck.querySelectorAll('.page')];
-  const N = pages.length;
-  const $ = id => d.getElementById(id);
+  const d = document, $ = id => d.getElementById(id);
   const WA = '628211019783';
-  const WA_MSG = 'Halo PT Matur Nuwun Nusantara, saya sudah melihat company profile digital Anda dan ingin bertanya mengenai ';
   const pad = n => String(n).padStart(2, '0');
-  let cur = -1, ready = false;
+  const sheets = [...d.querySelectorAll('.sheet')];
+  let curIdx = 0;
 
-  // tahun berdiri dihitung otomatis
+  d.documentElement.classList.add('js');
   $('yrs').textContent = new Date().getFullYear() - 1987;
-  $('tot').textContent = pad(N);
 
-  // folio di setiap halaman
-  pages.forEach((p, i) => {
-    if (i === 0) return;
-    const f = d.createElement('div');
-    f.className = 'folio';
-    f.innerHTML = `<span>PT Matur Nuwun Nusantara</span><b>${pad(i + 1)}</b>`;
-    p.querySelector('.in').appendChild(f);
+  /* Build Desktop Vertical Rail & TOC Drawer */
+  let navHtml = '', railHtml = '', grp = '';
+  sheets.forEach((s, i) => {
+    const num = pad(i + 1), ttl = s.dataset.title;
+    if (s.dataset.group !== grp) { grp = s.dataset.group; navHtml += `<div class="grp">${grp}</div>`; }
+    navHtml += `<a href="#${s.id}" data-i="${i}"><span class="n">${num}</span>${ttl}</a>`;
+    railHtml += `<a href="#${s.id}" data-i="${i}" data-tip="${num} · ${ttl}" aria-label="Halaman ${num}: ${ttl}"></a>`;
   });
-
-  // drawer daftar isi
-  let html = '', grp = '';
-  pages.forEach((p, i) => {
-    if (p.dataset.group !== grp) { grp = p.dataset.group; html += `<div class="grp">${grp}</div>`; }
-    html += `<a href="#${p.id}" data-i="${i}"><span class="n">${pad(i + 1)}</span>${p.dataset.title}</a>`;
-  });
-  $('drawerNav').innerHTML = html;
+  $('drawerNav').innerHTML = navHtml;
+  $('rail').innerHTML = railHtml;
   const dLinks = [...$('drawerNav').querySelectorAll('a')];
+  const rLinks = [...$('rail').querySelectorAll('a')];
 
-  const baseUrl = () => location.href.split('#')[0];
-  const waHref = topic => `https://wa.me/${WA}?text=${encodeURIComponent(WA_MSG + topic + '.')}`;
-
-  function setActive(i) {
-    if (i === cur || i < 0 || i >= N) return;
-    cur = i;
-    const p = pages[i];
-    pages.forEach((x, j) => x.classList.toggle('is-active', j === i));
-    p.classList.add('seen');
-    $('cur').textContent = pad(i + 1);
-    $('ttl').textContent = p.dataset.title;
-    $('prog').style.width = ((i + 1) / N * 100) + '%';
-    $('prev').disabled = i === 0;
-    $('next').disabled = i === N - 1;
+  function setCur(i) {
+    if (i === curIdx && $('hudCur').textContent === pad(i + 1)) return;
+    curIdx = i;
+    const s = sheets[i];
+    $('hudCur').textContent = pad(i + 1);
+    $('hudTtl').textContent = s.dataset.title;
+    $('shHereLbl').textContent = `${pad(i + 1)} · ${s.dataset.title}`;
     dLinks.forEach((a, j) => a.classList.toggle('cur', j === i));
-    const topic = i < 2 ? 'produk dan layanan Anda' : p.dataset.title.replace(/\s*\(\d\/\d\)/, '');
-    d.querySelectorAll('[data-wa]').forEach(a => a.href = waHref(topic));
-    $('shPageName').textContent = p.dataset.title;
-    history.replaceState(null, '', i === 0 ? baseUrl() : '#' + p.id);
+    rLinks.forEach((a, j) => a.classList.toggle('active', j === i));
+    const topic = i < 2 ? 'produk dan layanan Anda' : s.dataset.title;
+    $('hudWa').href = `https://wa.me/${WA}?text=` + encodeURIComponent(`Halo PT Matur Nuwun Nusantara, saya sedang melihat Company Profile (${topic}) dan ingin bertanya lebih lanjut.`);
   }
 
-  function goTo(i, instant) {
-    i = Math.max(0, Math.min(N - 1, i));
-    const p = pages[i];
-    const left = p.offsetLeft - (deck.clientWidth - p.offsetWidth) / 2;
-    deck.scrollTo({ left, behavior: instant || reduce ? 'auto' : 'smooth' });
-    if (instant) setActive(i);
+  /* Scroll progress + active sheet tracking */
+  const onScroll = () => {
+    const max = d.documentElement.scrollHeight - innerHeight;
+    $('progBar').style.width = (max > 0 ? Math.min(100, scrollY / max * 100) : 0) + '%';
+    const mid = innerHeight * 0.36;
+    let best = 0;
+    sheets.forEach((s, i) => { if (s.getBoundingClientRect().top <= mid) best = i; });
+    setCur(best);
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* Smooth reveal */
+  const rvs = [...d.querySelectorAll('.sheet[data-rv]')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -4% 0px', threshold: .02 });
+    rvs.forEach(el => io.observe(el));
+  } else rvs.forEach(el => el.classList.add('in'));
+
+  /* 03 Workflow pills */
+  const wfNotes = [
+    'Evaluasi kebutuhan ruang, beban daya, profil panas perangkat, serta potensi risiko kebakaran langsung di lokasi fasilitas.',
+    'Perancangan sistem mekanikal, elektrikal, dan TI yang disesuaikan dengan kebutuhan ruang dan peralatan fasilitas Anda.',
+    'Instalasi perangkat precision cooling, chiller, proteksi kebakaran, UPS, dan proteksi petir oleh tim berpengalaman.',
+    'Integrasi sistem ke BMS/DCIM serta pendampingan berkelanjutan agar fasilitas kritis beroperasi optimal.'
+  ];
+  const wfBtns = [...d.querySelectorAll('.wf-pill')];
+  wfBtns.forEach(b => b.onclick = () => {
+    wfBtns.forEach(x => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
+    $('wfNote').textContent = wfNotes[+b.dataset.wf];
+  });
+
+  /* 05 Bidang Keahlian interactive focus */
+  const xcards = [...d.querySelectorAll('#xgrid .xcard')];
+  xcards.forEach(c => {
+    const pick = () => xcards.forEach(x => x.classList.toggle('active', x === c));
+    c.addEventListener('click', pick);
+    c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+  });
+
+  /* 08 Chiller & CDU interactive spotlight */
+  const chBtns = [...d.querySelectorAll('#chSeg .sbtn')];
+  const chItems = [...d.querySelectorAll('[data-ch-item]')];
+  chBtns.forEach(b => b.onclick = () => {
+    const k = b.dataset.ch;
+    chBtns.forEach(x => x.classList.toggle('active', x === b));
+    chItems.forEach(it => it.classList.toggle('dim', k !== 'all' && it.dataset.chItem !== k));
+  });
+
+  /* 12 Proteksi Petir interactive layers */
+  const layers = [...d.querySelectorAll('#petirLayers .layer')];
+  layers.forEach(l => l.onclick = () => layers.forEach(x => x.classList.toggle('active', x === l)));
+
+  /* 13 DCIM Interactive Schematic */
+  const dNodes = [...d.querySelectorAll('.dcim-node')];
+  const dPaths = [...d.querySelectorAll('.dcim-path')];
+  const dTris = [...d.querySelectorAll('#dcimTri button')];
+  let dcimMode = 'all';
+  function setDcim(k) {
+    dcimMode = (k === dcimMode && k !== 'all') ? 'all' : k;
+    dNodes.forEach(n => n.classList.toggle('active', dcimMode === 'all' ? n.dataset.dn !== 'all' : n.dataset.dn === dcimMode));
+    dPaths.forEach(p => p.classList.toggle('active', dcimMode === 'all' || p.dataset.dp === dcimMode));
+    dTris.forEach(t => t.classList.toggle('active', dcimMode === 'all' || t.dataset.dn === dcimMode));
   }
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const idxOf = id => pages.findIndex(p => p.id === id);
+  dNodes.forEach(n => {
+    n.onclick = () => setDcim(n.dataset.dn);
+    n.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setDcim(n.dataset.dn); } };
+  });
+  dTris.forEach(t => t.onclick = () => setDcim(t.dataset.dn));
 
-  // deteksi halaman aktif dari posisi scroll
-  let raf;
-  deck.addEventListener('scroll', () => {
-    if (!ready) return;
-    cancelAnimationFrame(raf);
-    raf = requestAnimationFrame(() => {
-      const c = deck.scrollLeft + deck.clientWidth / 2;
-      let best = 0, bd = Infinity;
-      pages.forEach((p, i) => { const m = Math.abs(p.offsetLeft + p.offsetWidth / 2 - c); if (m < bd) { bd = m; best = i; } });
-      setActive(best);
-    });
-  }, { passive: true });
-
-  $('prev').onclick = () => goTo(cur - 1);
-  $('next').onclick = () => goTo(cur + 1);
-
-  // tautan internal (#id) dan tombol data-go
-  d.addEventListener('click', e => {
-    const go = e.target.closest('[data-go]');
-    const a = e.target.closest('a[href^="#"]');
-    const id = go ? go.dataset.go : a ? a.getAttribute('href').slice(1) : null;
-    if (id && idxOf(id) > -1) { e.preventDefault(); closeAll(); goTo(idxOf(id)); return; }
-    // klik halaman tetangga (desktop)
-    const pg = e.target.closest('.page');
-    if (pg && !pg.classList.contains('is-active') && innerWidth >= 860) { e.preventDefault(); goTo(pages.indexOf(pg)); }
+  /* 14 Pengalaman Proyek filter */
+  const pBtns = [...d.querySelectorAll('#projSeg .sbtn')];
+  const pItems = [...d.querySelectorAll('#pgal .ph')];
+  pBtns.forEach(b => b.onclick = () => {
+    const k = b.dataset.p;
+    pBtns.forEach(x => x.classList.toggle('active', x === b));
+    pItems.forEach(it => it.classList.toggle('hidden', k !== 'all' && it.dataset.p !== k));
   });
 
-  // keyboard
-  d.addEventListener('keydown', e => {
-    if (e.target.closest('input,textarea')) return;
-    if (e.key === 'Escape') return closeAll();
-    if ($('lb').classList.contains('on') || $('drawer').classList.contains('on')) return;
-    if (['ArrowRight', 'PageDown'].includes(e.key)) { e.preventDefault(); goTo(cur + 1); }
-    if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); goTo(cur - 1); }
-    if (e.key === 'Home') goTo(0);
-    if (e.key === 'End') goTo(N - 1);
+  /* 15 Referensi Pekerjaan tabs */
+  const rBtns = [...d.querySelectorAll('#refSeg .sbtn')];
+  const rItems = [...d.querySelectorAll('#refWrap .refbox')];
+  rBtns.forEach(b => b.onclick = () => {
+    const k = b.dataset.r;
+    rBtns.forEach(x => x.classList.toggle('active', x === b));
+    rItems.forEach(it => it.classList.toggle('hidden', k !== 'all' && it.dataset.r !== k));
   });
 
-  // roda mouse vertikal -> pindah halaman (desktop)
-  let lock = 0;
-  deck.addEventListener('wheel', e => {
-    if (Math.abs(e.deltaX) > Math.abs(e.deltaY) || e.ctrlKey) return;
-    const p = pages[cur], dir = Math.sign(e.deltaY);
-    const canScroll = dir > 0 ? p.scrollTop + p.clientHeight < p.scrollHeight - 2 : p.scrollTop > 0;
-    if (canScroll && p.contains(e.target)) return;
-    e.preventDefault();
-    if (Date.now() < lock || Math.abs(e.deltaY) < 4) return;
-    lock = Date.now() + 650;
-    goTo(cur + dir);
-  }, { passive: false });
-
-  // overlays
+  /* Overlays: Drawer, Share Modal, Lightbox */
   const scrim = $('scrim');
-  function open(el, btn) { closeAll(); el.classList.add('on'); el.setAttribute('aria-hidden', 'false'); scrim.classList.add('on'); if (btn) btn.setAttribute('aria-expanded', 'true'); const f = el.querySelector('a.cur, button, a'); f && f.focus({ preventScroll: true }); }
   function closeAll() {
-    ['drawer', 'sheet'].forEach(id => { $(id).classList.remove('on'); $(id).setAttribute('aria-hidden', 'true'); });
+    ['drawer', 'shareModal'].forEach(id => { $(id).classList.remove('on'); $(id).setAttribute('aria-hidden', 'true'); });
     $('btnToc').setAttribute('aria-expanded', 'false');
     scrim.classList.remove('on');
     $('lb').classList.remove('on', 'z', 'light');
   }
-  $('btnToc').onclick = () => open($('drawer'), $('btnToc'));
+  function openBox(el, btn) {
+    closeAll(); el.classList.add('on'); el.setAttribute('aria-hidden', 'false'); scrim.classList.add('on');
+    if (btn) btn.setAttribute('aria-expanded', 'true');
+  }
+  $('btnToc').onclick = () => openBox($('drawer'), $('btnToc'));
+  dLinks.forEach(a => a.addEventListener('click', closeAll));
   scrim.onclick = closeAll;
   d.querySelectorAll('[data-close]').forEach(b => b.onclick = closeAll);
+  d.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
 
-  // share
-  const shareText = 'Company Profile PT Matur Nuwun Nusantara: precision cooling, daya cadangan, dan proteksi kebakaran untuk pusat data dan fasilitas kritis.';
-  $('btnShare').onclick = () => {
-    const pageUrl = location.href, p = pages[cur];
-    $('shWaAll').href = 'https://wa.me/?text=' + encodeURIComponent(shareText + '\n\n' + baseUrl());
-    $('shWaPage').href = 'https://wa.me/?text=' + encodeURIComponent(p.dataset.title + ' · PT Matur Nuwun Nusantara\n' + pageUrl);
+  /* Share */
+  const baseUrl = () => location.href.split('#')[0];
+  const shareTxt = 'Company Profile PT Matur Nuwun Nusantara — solusi infrastruktur pusat data dan fasilitas kritis sejak 1987.';
+  function openShare() {
+    const curSheet = sheets[curIdx];
+    const pageUrl = curIdx === 0 ? baseUrl() : baseUrl() + '#' + curSheet.id;
+    $('shWaAll').href = 'https://wa.me/?text=' + encodeURIComponent(shareTxt + '\n\n' + baseUrl());
+    $('shWaHere').href = 'https://wa.me/?text=' + encodeURIComponent(`Company Profile PT Matur Nuwun Nusantara · ${curSheet.dataset.title}\n` + pageUrl);
     $('shNative').hidden = !navigator.share;
-    open($('sheet'));
-  };
+    openBox($('shareModal'));
+  }
+  $('btnShare').onclick = openShare;
+  $('btnShare2').onclick = openShare;
   $('shCopy').onclick = async () => {
-    try { await navigator.clipboard.writeText(location.href); toast('Tautan disalin'); }
-    catch { prompt('Salin tautan ini:', location.href); }
+    try { await navigator.clipboard.writeText(baseUrl()); toast('Tautan profil disalin'); }
+    catch { prompt('Salin tautan:', baseUrl()); }
     closeAll();
   };
-  $('shNative').onclick = () => { navigator.share({ title: d.title, text: shareText, url: location.href }).catch(() => {}); closeAll(); };
+  $('shNative').onclick = () => { navigator.share({ title: d.title, text: shareTxt, url: baseUrl() }).catch(() => {}); closeAll(); };
 
-  let tt;
-  function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2200); }
-
-  // lightbox
+  /* Lightbox */
   d.querySelectorAll('[data-zoom]').forEach(el => {
-    el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0');
     const img = el.querySelector('img');
-    el.setAttribute('aria-label', 'Perbesar: ' + img.alt);
-    const show = () => {
-      if (innerWidth >= 860 && !el.closest('.page').classList.contains('is-active')) return;
-      $('lbImg').src = img.currentSrc || img.src; $('lbImg').alt = img.alt;
+    if (!img) return;
+    el.setAttribute('tabindex', '0');
+    const openLb = () => {
+      $('lbImg').src = img.currentSrc || img.src;
+      $('lbImg').alt = img.alt;
+      $('lbCap').textContent = (el.dataset.caption || img.alt) + ' · Ketuk untuk zoom';
       $('lb').classList.toggle('light', el.hasAttribute('data-light'));
       $('lb').classList.add('on');
-      $('lb').querySelector('[data-close]').focus();
     };
-    el.addEventListener('click', show);
-    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
+    el.addEventListener('click', e => { if (e.target.closest('a,button')) return; openLb(); });
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(); } });
   });
   $('lbStage').onclick = e => {
-    const lb = $('lb'), st = $('lbStage');
-    const r = $('lbImg').getBoundingClientRect();
+    const lb = $('lb'), st = $('lbStage'), r = $('lbImg').getBoundingClientRect();
     const fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
     lb.classList.toggle('z');
     if (lb.classList.contains('z')) requestAnimationFrame(() => { st.scrollLeft = fx * st.scrollWidth - st.clientWidth / 2; st.scrollTop = fy * st.scrollHeight - st.clientHeight / 2; });
   };
 
-  // vCard
+  /* vCard */
   $('btnVcf').onclick = () => {
-    const v = ['BEGIN:VCARD', 'VERSION:3.0', 'N:;PT Matur Nuwun Nusantara;;;', 'FN:PT Matur Nuwun Nusantara', 'ORG:PT Matur Nuwun Nusantara',
-      'TEL;TYPE=WORK,VOICE:+622183702969', 'TEL;TYPE=WORK,VOICE:+622183706316', 'TEL;TYPE=WORK,VOICE:+62218300811', 'TEL;TYPE=WORK,VOICE:+62218300812', 'TEL;TYPE=CELL:+628211019783',
-      'EMAIL;TYPE=WORK:marketing@maturnuwun.co.id', 'URL:https://www.maturnuwun.co.id',
+    const v = ['BEGIN:VCARD','VERSION:3.0','N:;PT Matur Nuwun Nusantara;;;','FN:PT Matur Nuwun Nusantara','ORG:PT Matur Nuwun Nusantara',
+      'TEL;TYPE=WORK,VOICE:+622183702969','TEL;TYPE=WORK,VOICE:+622183706316','TEL;TYPE=WORK,VOICE:+62218300811','TEL;TYPE=WORK,VOICE:+62218300812','TEL;TYPE=CELL:+628211019783',
+      'EMAIL;TYPE=WORK:marketing@maturnuwun.co.id','URL:https://www.maturnuwun.co.id',
       'ADR;TYPE=WORK:;;Jl. Tebet Dalam IV D No. 24;Jakarta Selatan;DKI Jakarta;12810;Indonesia',
-      'NOTE:Precision cooling\\, chiller\\, fire suppression\\, fire alarm\\, UPS\\, proteksi petir\\, DCIM', 'END:VCARD'].join('\r\n');
+      'NOTE:Precision cooling\\, chiller\\, fire suppression\\, fire alarm\\, UPS\\, proteksi petir\\, DCIM','END:VCARD'].join('\r\n');
     const a = d.createElement('a');
     a.href = URL.createObjectURL(new Blob([v], { type: 'text/vcard' }));
     a.download = 'PT-Matur-Nuwun-Nusantara.vcf';
@@ -952,11 +1292,8 @@ a{color:inherit}
     toast('Kontak diunduh');
   };
 
-  // halaman awal dari hash (tautan per halaman)
-  const start = Math.max(0, idxOf(initHash));
-  requestAnimationFrame(() => { goTo(start, true); requestAnimationFrame(() => { ready = true; }); });
-  addEventListener('hashchange', () => { const i = idxOf(decodeURIComponent(location.hash.slice(1))); if (i > -1 && i !== cur) goTo(i); });
-  addEventListener('resize', () => { if (cur >= 0) goTo(cur, true); });
+  let tt;
+  function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2200); }
 })();
 </script>
 </body>
